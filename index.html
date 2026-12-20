@@ -1,0 +1,1711 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>학원 광고 자가진단 | 과태료 최대 300만 원 맞기 전 1분 무료 점검 · 학원광고 안심체크</title>
+<meta name="description" content="학원·교습소 광고의 필수 표시 4항목(등록번호·명칭·교습과정·교습비)과 과대·거짓·선행학습 유발 표현을 1분 만에 무료로 자가진단하고, 바로 쓸 수 있는 안전 문구를 받아보세요. 가입 없이 0원.">
+<style>
+  :root {
+    --ink: #0f172a;
+    --muted: #5b6577;
+    --line: #e2e8f0;
+    --bg: #f5f7fb;
+    --surface: #ffffff;
+    --primary: #1e4fd8;
+    --primary-dark: #163da8;
+    --navy-1: #081633;
+    --navy-2: #14306e;
+    --amber: #fbbf24;
+    --danger: #dc2626;
+    --danger-bg: #fef2f2;
+    --danger-line: #fecaca;
+    --caution: #b45309;
+    --caution-bg: #fffbeb;
+    --caution-line: #fde68a;
+    --safe: #047857;
+    --safe-bg: #ecfdf5;
+    --safe-line: #a7f3d0;
+    --radius: 16px;
+    --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  .icon-svg { width: 18px; height: 18px; flex: 0 0 auto; vertical-align: -3px; }
+  .ico .icon-svg { width: 20px; height: 20px; vertical-align: 0; }
+  .notice-bar { background: #fff8e6; border-bottom: 1px solid #fde68a; color: #7c4a03; font-size: 13px; line-height: 1.55; padding: 9px 0; }
+  .notice-bar .wrap { display: flex; gap: 8px; align-items: flex-start; }
+  .notice-bar strong { color: #5b3702; }
+  .notice-bar .icon-svg { margin-top: 2px; color: #b45309; }
+  .consent-row { display: flex; gap: 10px; align-items: flex-start; margin-top: 14px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fbfcff; font-size: 13px; color: #334155; }
+  .consent-row input[type="checkbox"] { margin-top: 3px; width: 16px; height: 16px; accent-color: var(--primary); flex: 0 0 auto; }
+  .consent-row label { cursor: pointer; }
+  .consent-row .req { color: #b91c1c; font-weight: 800; }
+  .position-note { background: #eef4ff; border: 1px solid #c7d7fe; color: #17306b; border-radius: 12px; padding: 12px 16px; font-size: 13px; line-height: 1.6; margin: 0 0 18px; }
+  body {
+    margin: 0;
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    word-break: keep-all;
+  }
+  a { color: var(--primary); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+  /* ---------- Header ---------- */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(8, 22, 51, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 800; font-size: 17px; letter-spacing: -0.02em; }
+  .brand-mark { width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(135deg, var(--amber), #f97316); display: inline-flex; align-items: center; justify-content: center; color: #081633; font-weight: 900; font-size: 15px; }
+  .brand small { font-weight: 500; font-size: 11px; color: #cbd5e1; margin-left: 4px; }
+  .nav { display: flex; align-items: center; gap: 20px; }
+  .nav a { color: #dbe4f5; text-decoration: none; font-size: 14px; font-weight: 600; }
+  .nav a:hover { color: #fff; }
+  .nav .nav-cta { background: var(--amber); color: #081633; padding: 8px 14px; border-radius: 999px; font-weight: 800; }
+  @media (max-width: 760px) { .nav .nav-link { display: none; } .brand small { display: none; } }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    background:
+      radial-gradient(900px 400px at 85% -10%, rgba(37, 99, 235, 0.45), transparent 60%),
+      linear-gradient(160deg, var(--navy-1), var(--navy-2));
+    color: #fff;
+    padding: 64px 0 56px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image: linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent 85%);
+  }
+  .hero .wrap { position: relative; z-index: 1; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #dbe7ff; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px; }
+  .hero h1 { font-size: clamp(28px, 4.4vw, 46px); line-height: 1.24; letter-spacing: -0.03em; margin: 18px 0 14px; font-weight: 800; }
+  .hero h1 .hl { color: var(--amber); }
+  .hero h1 .thin { font-weight: 500; color: #c7d6f5; }
+  .hero p.lead { font-size: clamp(15px, 1.7vw, 18px); color: #d4e0f7; max-width: 720px; margin: 0 0 26px; }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; cursor: pointer; font-family: inherit; font-weight: 800; border-radius: 12px; text-decoration: none; transition: transform 0.05s ease, box-shadow 0.15s ease, background 0.15s ease; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--primary); color: #fff; padding: 14px 22px; font-size: 16px; box-shadow: 0 8px 20px rgba(30, 79, 216, 0.35); }
+  .btn-primary:hover { background: var(--primary-dark); }
+  .btn-amber { background: var(--amber); color: #081633; padding: 14px 22px; font-size: 16px; box-shadow: 0 8px 20px rgba(251, 191, 36, 0.25); }
+  .btn-amber:hover { background: #fcd34d; }
+  .btn-ghost-light { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.28); padding: 14px 20px; font-size: 15px; }
+  .btn-ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); padding: 10px 16px; font-size: 14px; }
+  .btn-ghost:hover { background: #f1f5f9; }
+  .btn-sm { padding: 9px 14px; font-size: 13px; border-radius: 10px; }
+  .hero-note { margin-top: 14px; font-size: 13px; color: #a9bce0; }
+  .hero-stats { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin-top: 34px; }
+  .stat { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; padding: 14px 16px; }
+  .stat b { display: block; font-size: 20px; letter-spacing: -0.02em; color: #fff; }
+  .stat span { font-size: 12.5px; color: #b9c9ea; line-height: 1.45; display: block; margin-top: 2px; }
+  .stat cite { display: block; font-style: normal; font-size: 11px; color: #8aa1cf; margin-top: 6px; }
+  @media (max-width: 900px) { .hero-stats { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+  @media (max-width: 520px) { .hero-stats { grid-template-columns: 1fr; } }
+
+  /* ---------- Sections ---------- */
+  section.block { padding: 64px 0 8px; }
+  .sec-head { margin-bottom: 26px; }
+  .sec-head .eyebrow { color: var(--primary); font-weight: 800; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .sec-head h2 { font-size: clamp(23px, 3vw, 32px); letter-spacing: -0.03em; margin: 6px 0 8px; line-height: 1.3; }
+  .sec-head p { color: var(--muted); margin: 0; max-width: 760px; font-size: 15px; }
+
+  /* ---------- Why cards ---------- */
+  .why-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+  @media (max-width: 860px) { .why-grid { grid-template-columns: 1fr; } }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: 0 2px 10px rgba(15,23,42,0.03); }
+  .card h3 { margin: 10px 0 8px; font-size: 17px; letter-spacing: -0.02em; line-height: 1.4; }
+  .card p { margin: 0; color: var(--muted); font-size: 14px; }
+  .card .ico { width: 38px; height: 38px; border-radius: 10px; background: #e8efff; color: var(--primary); display: inline-flex; align-items: center; justify-content: center; font-size: 18px; }
+  .small-src { font-size: 12px; color: #8893a7; margin-top: 8px; display: block; }
+  .table-card { margin-top: 16px; }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f8fafc; font-size: 13px; color: #334155; white-space: nowrap; }
+  .table-note { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; }
+
+  /* ---------- Tool ---------- */
+  #tool { scroll-margin-top: 70px; }
+  .tool-shell { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); overflow: hidden; }
+  .tool-top { padding: 22px 24px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; background: #fbfcff; }
+  .tool-top h3 { margin: 0; font-size: 19px; letter-spacing: -0.02em; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 999px; background: #e8efff; color: var(--primary-dark); }
+  .pill-green { background: var(--safe-bg); color: var(--safe); }
+  .tool-body { padding: 24px; }
+  .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+  @media (max-width: 760px) { .form-grid { grid-template-columns: 1fr; } }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field.full { grid-column: 1 / -1; }
+  .field label, .field .flabel { font-size: 13px; font-weight: 700; color: #334155; }
+  .field .hint { font-size: 12px; color: #7c879b; font-weight: 500; }
+  input[type="text"], input[type="email"], input[type="tel"], select, textarea {
+    width: 100%; border: 1px solid #cfd8e6; border-radius: 10px; padding: 11px 12px; font-family: inherit; font-size: 14.5px; color: var(--ink); background: #fff; outline: none;
+  }
+  input[type="text"]:focus, input[type="email"]:focus, input[type="tel"]:focus, select:focus, textarea:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(30,79,216,0.14); }
+  textarea { resize: vertical; min-height: 180px; line-height: 1.6; }
+  .seg { display: inline-flex; background: #eef2f9; border-radius: 10px; padding: 4px; gap: 4px; width: fit-content; }
+  .seg label { cursor: pointer; padding: 7px 16px; border-radius: 8px; font-size: 14px; font-weight: 700; color: #52607a; }
+  .seg input { position: absolute; opacity: 0; pointer-events: none; }
+  .seg input:checked + span { background: #fff; color: var(--primary-dark); box-shadow: 0 1px 4px rgba(15,23,42,0.15); }
+  .seg span { display: inline-block; padding: 7px 16px; border-radius: 8px; margin: -7px -16px; }
+  .sample-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+  .sample-row .lbl { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+  .btn-sample-bad { background: #fff1f2; color: #b91c1c; border: 1px solid #fecdd3; }
+  .btn-sample-good { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+  .btn-sample-bad:hover { background: #ffe4e6; }
+  .btn-sample-good:hover { background: #d1fae5; }
+  .run-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 18px; }
+  .run-row .btn-primary { padding: 15px 26px; font-size: 16.5px; }
+  .inline-error { background: var(--danger-bg); border: 1px solid var(--danger-line); color: #991b1b; padding: 10px 14px; border-radius: 10px; font-size: 13.5px; margin-top: 12px; }
+  .touch-note { font-size: 12.5px; color: #7c879b; margin: 14px 0 0; }
+
+  /* ---------- Results ---------- */
+  #results { margin-top: 26px; }
+  #results[hidden] { display: none; }
+  .result-card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); overflow: hidden; }
+  .grade-banner { padding: 24px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+  .grade-banner.danger { background: linear-gradient(135deg, #fff5f5, #fee2e2); }
+  .grade-banner.caution { background: linear-gradient(135deg, #fffdf5, #fef3c7); }
+  .grade-banner.safe { background: linear-gradient(135deg, #f3fdf8, #d1fae5); }
+  .grade-main { display: flex; align-items: center; gap: 16px; }
+  .grade-circle { width: 78px; height: 78px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; font-weight: 800; flex: 0 0 auto; }
+  .grade-circle b { font-size: 21px; line-height: 1.1; }
+  .grade-circle span { font-size: 11px; opacity: 0.9; }
+  .danger .grade-circle { background: var(--danger); }
+  .caution .grade-circle { background: #d97706; }
+  .safe .grade-circle { background: #059669; }
+  .grade-text h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: -0.02em; }
+  .grade-text p { margin: 0; font-size: 14px; color: #334155; max-width: 560px; }
+  .grade-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .chip { font-size: 12.5px; font-weight: 700; padding: 5px 10px; border-radius: 999px; background: #fff; border: 1px solid #d7dee9; color: #334155; }
+  .chip-red { border-color: #fca5a5; color: #991b1b; background: #fff5f5; }
+  .chip-amber { border-color: #fcd34d; color: #92400e; background: #fffdf2; }
+  .result-body { padding: 24px; display: flex; flex-direction: column; gap: 26px; }
+  .res-sec h4 { font-size: 16px; margin: 0 0 10px; letter-spacing: -0.01em; display: flex; align-items: center; gap: 8px; }
+  .req-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+  @media (max-width: 760px) { .req-grid { grid-template-columns: 1fr; } }
+  .req-item { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: flex; gap: 12px; align-items: flex-start; }
+  .req-item .st { width: 28px; height: 28px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; font-weight: 900; font-size: 14px; flex: 0 0 auto; }
+  .req-item.ok { background: #f6fefb; border-color: var(--safe-line); }
+  .req-item.ok .st { background: #d1fae5; color: #047857; }
+  .req-item.partial { background: #fffdf5; border-color: var(--caution-line); }
+  .req-item.partial .st { background: #fef3c7; color: #b45309; }
+  .req-item.missing, .req-item.mismatch { background: #fff7f7; border-color: var(--danger-line); }
+  .req-item.missing .st, .req-item.mismatch .st { background: #fee2e2; color: #b91c1c; }
+  .req-item .t { font-size: 13px; font-weight: 800; color: #334155; }
+  .req-item .s { font-size: 12px; font-weight: 700; }
+  .req-item.ok .s { color: #047857; } .req-item.partial .s { color: #b45309; } .req-item.missing .s, .req-item.mismatch .s { color: #b91c1c; }
+  .req-item .n { font-size: 12.5px; color: #5b6577; margin-top: 2px; }
+  .finding { border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 10px; background: #fff; }
+  .finding.sev-high { border-left: 5px solid var(--danger); }
+  .finding.sev-mid { border-left: 5px solid #d97706; }
+  .finding.sev-low { border-left: 5px solid #94a3b8; }
+  .finding-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .sev-tag { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; }
+  .sev-tag.high { background: #fee2e2; color: #991b1b; }
+  .sev-tag.mid { background: #fef3c7; color: #92400e; }
+  .sev-tag.low { background: #e2e8f0; color: #475569; }
+  .finding h5 { margin: 0; font-size: 15px; letter-spacing: -0.01em; }
+  .finding .quote { margin: 8px 0; font-size: 13.5px; color: #7f1d1d; background: #fff5f5; border: 1px dashed #fca5a5; padding: 8px 10px; border-radius: 8px; }
+  .finding .quote mark { background: #fecaca; color: #7f1d1d; font-weight: 700; padding: 0 3px; border-radius: 3px; }
+  .finding .detail { font-size: 13px; color: #475569; margin: 4px 0; }
+  .kv { display: grid; grid-template-columns: 86px 1fr; gap: 4px 10px; font-size: 13px; margin-top: 8px; }
+  .kv dt { color: #7c879b; font-weight: 700; }
+  .kv dd { margin: 0; color: #334155; }
+  .kv dd.fix { color: #0f3c8a; }
+  .kv dd.pen { color: #991b1b; }
+  .kv dd.swap { color: #047857; }
+  .no-findings { background: var(--safe-bg); border: 1px solid var(--safe-line); color: #065f46; padding: 14px 16px; border-radius: 12px; font-size: 14px; }
+  .safe-block-wrap { background: #0b1b3f; color: #e6eeff; border-radius: 14px; padding: 16px 18px; }
+  .safe-block-wrap pre { margin: 0; white-space: pre-wrap; word-break: break-word; font-family: "SFMono-Regular", Consolas, "Malgun Gothic", monospace; font-size: 13.5px; line-height: 1.7; }
+  .safe-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .btn-copy { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.25); padding: 9px 14px; font-size: 13px; border-radius: 9px; }
+  .btn-copy:hover { background: rgba(255,255,255,0.2); }
+  .example-ad { background: #f8fafc; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; white-space: pre-wrap; font-size: 13.5px; color: #334155; line-height: 1.7; }
+  .res-foot { font-size: 12.5px; color: #7c879b; border-top: 1px dashed var(--line); padding-top: 14px; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+
+  /* ---------- Pricing ---------- */
+  .price-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; align-items: stretch; }
+  @media (max-width: 900px) { .price-grid { grid-template-columns: 1fr; } }
+  .price-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 12px; position: relative; }
+  .price-card.featured { border: 2px solid var(--primary); box-shadow: 0 14px 34px rgba(30, 79, 216, 0.16); }
+  .ribbon { position: absolute; top: -13px; left: 22px; background: var(--primary); color: #fff; font-size: 12px; font-weight: 800; padding: 4px 12px; border-radius: 999px; }
+  .price-card h3 { margin: 0; font-size: 18px; letter-spacing: -0.02em; }
+  .price { font-size: 30px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; }
+  .price small { font-size: 13px; font-weight: 600; color: var(--muted); }
+  .price-desc { font-size: 13.5px; color: var(--muted); margin: 0; }
+  .price-card ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; color: #334155; flex: 1; }
+  .price-card li { padding-left: 22px; position: relative; }
+  .price-card li::before { content: "✓"; position: absolute; left: 0; color: var(--primary); font-weight: 900; }
+  .price-card .sub-tier { display: flex; justify-content: space-between; align-items: center; border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; font-size: 13px; background: #fbfcff; }
+  .price-card .sub-tier b { font-size: 14px; }
+  .pricing-note { font-size: 12.5px; color: var(--muted); margin-top: 14px; }
+
+  /* ---------- Waitlist form / modal ---------- */
+  .waitlist { margin-top: 30px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 24px; box-shadow: 0 2px 10px rgba(15,23,42,0.04); }
+  .waitlist h3 { margin: 0 0 4px; font-size: 19px; }
+  .waitlist p.wl-desc { margin: 0 0 16px; color: var(--muted); font-size: 13.5px; }
+  .wl-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+  @media (max-width: 760px) { .wl-grid { grid-template-columns: 1fr; } }
+  .demo-flag { display: inline-block; font-size: 11.5px; font-weight: 800; color: #92400e; background: #fef3c7; border: 1px solid #fde68a; padding: 3px 8px; border-radius: 6px; margin-left: 6px; vertical-align: middle; }
+  .modal-overlay { position: fixed; inset: 0; background: rgba(8, 22, 51, 0.6); display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 100; }
+  .modal-overlay[hidden] { display: none; }
+  .modal { background: #fff; border-radius: 18px; max-width: 480px; width: 100%; padding: 26px; box-shadow: 0 24px 60px rgba(0,0,0,0.3); }
+  .modal h3 { margin: 0 0 8px; font-size: 19px; display: flex; align-items: center; gap: 8px; }
+  .modal .m-body { font-size: 14px; color: #334155; line-height: 1.7; }
+  .modal .m-body .summary-box { background: #f8fafc; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin: 10px 0; font-size: 13px; color: #334155; }
+  .modal .m-actions { margin-top: 18px; display: flex; justify-content: flex-end; }
+  .modal-ico { width: 34px; height: 34px; border-radius: 10px; background: #fef3c7; color: #b45309; display: inline-flex; align-items: center; justify-content: center; font-size: 18px; }
+
+  /* ---------- Footer ---------- */
+  .site-footer { margin-top: 72px; background: #0b1b3f; color: #b9c9ea; padding: 40px 0 36px; font-size: 13px; line-height: 1.75; }
+  .site-footer h4 { color: #fff; margin: 0 0 8px; font-size: 14px; }
+  .disclaimer-box { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 12px; padding: 16px 18px; margin-bottom: 18px; color: #dbe4f5; }
+  .disclaimer-box strong { color: #fff; }
+  .site-footer a { color: #9fc0ff; }
+  .site-footer ul { margin: 6px 0 0; padding-left: 18px; }
+  .site-footer .foot-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; }
+  @media (max-width: 760px) { .site-footer .foot-grid { grid-template-columns: 1fr; } }
+  .copyright { margin-top: 20px; font-size: 12px; color: #8aa1cf; }
+
+  @media print {
+    body.printing-result { background: #fff; }
+    body.printing-result .no-print { display: none !important; }
+    body.printing-result #results { margin-top: 0; }
+    body.printing-result .result-card { box-shadow: none; border: 0; }
+    body.printing-result .safe-block-wrap { background: #f1f5f9; color: #0f172a; border: 1px solid #cbd5e1; }
+    body.printing-result .btn-copy { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header no-print">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="brand-mark">안</span>
+      학원광고 안심체크 <small>가칭 · 무료 자가진단</small>
+    </a>
+    <nav class="nav">
+      <a class="nav-link" href="#why">왜 필요한가</a>
+      <a class="nav-link" href="#tool">무료 진단</a>
+      <a class="nav-link" href="#pricing">패키지·가격</a>
+      <a class="nav-cta" href="#tool">1분 무료 진단</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section class="hero no-print" id="top">
+  <div class="wrap">
+    <span class="hero-badge">학원법 제15조③ · 시행령 제16조의3 기반 | 0원 · 가입 없음 · 서버 전송 없음</span>
+    <h1>과태료 <span class="hl">최대 300만 원</span><span class="thin">(평균 133만 원)</span><br>맞기 전 <span class="hl">1분 학원 광고 자가진단</span></h1>
+    <p class="lead">등록번호·명칭·교습과정·교습비 <strong>4대 필수 표시</strong>와 과대·거짓·선행학습 유발 표현을 무료로 점검하고, 내 광고문에 바로 붙여넣을 수 있는 <strong>수정 문구</strong>까지 받아보세요.</p>
+    <div class="hero-cta">
+      <a class="btn btn-amber" href="#tool">무료로 자가진단하기 →</a>
+      <a class="btn btn-ghost-light" href="#pricing">패키지·가격 보기</a>
+    </div>
+    <p class="hero-note">※ 법정 과태료 상한은 300만 원(학원법 제23조)이며, 2025년 부과 2,278건·30억 3,729만 원의 건당 평균이 약 133만 원입니다(뉴시스 2026-09-29 보도). 과태료 상한 1,000만 원 상향은 추진 중으로 보도되었습니다(확정 전). 본 페이지는 교육지원청 공개 점검 기준과 학원법 제15조에 따른 표시사항 누락·금지표현을 확인하는 <strong>참고용 실무 점검</strong> 도구이며, 법률 자문이 아닙니다.</p>
+    <div class="hero-stats">
+      <div class="stat"><b>2,051건</b><span>2025년 학원·교습소 광고 관련 적발 (2023년 594건 → 2년 새 3.5배)</span><cite>뉴시스 2026-09-29</cite></div>
+      <div class="stat"><b>2,278건 · 30.4억 원</b><span>2025년 과태료 부과 (건당 평균 약 133만 원)</span><cite>뉴시스 2026-09-29</cite></div>
+      <div class="stat"><b>413 / 708곳</b><span>서울 중부교육지원청 온라인 광고 대조 점검 시정률 58.3% (2026.3~11)</span><cite>세계타임즈 2026-11-19</cite></div>
+      <div class="stat"><b>1차 50만 원~</b><span>교습비등 미표시 과태료 1차 기준 (거짓 표시는 1차 100만 원)</span><cite>학원법 시행령 별표 5</cite></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= NOTICE BAR ======================= -->
+<div class="notice-bar no-print" role="note">
+  <div class="wrap">
+    <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"></path><path d="M12 10v4"></path><path d="M12 17h.01"></path></svg>
+    <span><strong>참고용 실무 점검 안내:</strong> 이 페이지는 교육지원청 공개 점검 기준과 학원법 제15조에 따른 표시사항 누락·금지표현을 확인하는 참고용 실무 점검 도구이며, <strong>법률 자문이 아닙니다.</strong> 진단 결과는 어떤 처분도 보장하거나 면제하지 않으며, 최종 판단은 관할 교육지원청에 확인하세요.</span>
+  </div>
+</div>
+
+<!-- ======================= WHY ======================= -->
+<section class="block no-print" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Why now</div>
+      <h2>교육청은 이미 네이버 플레이스·블로그·인스타까지 보고 있습니다</h2>
+      <p>학원법은 학습자를 모집할 목적으로 인쇄물·인터넷 등에 광고할 때 <strong>① 등록(신고)번호 ② 학원(교습소) 명칭 ③ 교습과정 또는 교습과목 ④ 교습비등</strong>을 표시하도록 정하고 있습니다. 홈페이지·네이버 플레이스·블로그·카페·인스타그램 등 SNS가 모두 포함됩니다.</p>
+    </div>
+    <div class="why-grid">
+      <div class="card">
+        <span class="ico"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6"></path><path d="M5 10v10h14V10"></path><path d="M9 20v-6h6v6"></path></svg></span>
+        <h3>교육청이 나이스 등록정보와 온라인 광고를 대조합니다</h3>
+        <p>서울 중부교육지원청은 2026년 3~11월 관내 708곳을 점검해 413곳(58.3%)을 시정했습니다. 등록번호 누락·오기 138건, 교습비 불일치 92건, 교습과정 일부 기재 90건, 명칭 불일치 39건, 교습소의 '학원' 명칭 사용 10건, 과대광고 18건이었습니다.</p>
+        <span class="small-src">세계타임즈 2026-11-19 · 중구신문 2026-11-19</span>
+      </div>
+      <div class="card">
+        <span class="ico"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
+        <h3>실제로 걸리는 것은 '과대 표현'보다 '필수 표시 누락'</h3>
+        <p>서울시교육청 2026년 2~4월 특별점검(730곳)에서 228건이 적발됐는데, 광고 시 표시·게시 위반이 18건인 반면 거짓·과대광고는 2건이었습니다. 문구를 다듬기 전에 <strong>등록번호·명칭·교습과정·교습비를 정확히 적는 것</strong>이 먼저입니다.</p>
+        <span class="small-src">교육을 비추다 2026-04-21 · 파이낸스투데이 2026-04-21</span>
+      </div>
+      <div class="card">
+        <span class="ico"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"></path><path d="M12 10v4"></path><path d="M12 17h.01"></path></svg></span>
+        <h3>처벌은 과태료 + 벌점 + 행정처분으로 이어집니다</h3>
+        <p>교습비등 미표시는 1차 50만 원부터, 거짓 표시는 1차 100만 원부터 시작해 3차에는 300만 원입니다. 과대광고는 벌점 20점, 거짓 광고는 벌점 35점(1차 기준)에 교습정지·등록말소까지 가능합니다. 과태료 상한을 1,000만 원으로 올리는 개정도 추진 중입니다.</p>
+        <span class="small-src">학원법 시행령 별표 5 · 북부교육지원청 안내(2025-02-21) · 동아일보 2026-04-21</span>
+      </div>
+    </div>
+
+    <div class="card table-card">
+      <h3 style="margin-top:0">알아두면 좋은 1차 위반 기준 (서울 일부 교육지원청 공개 기준 · 참고용)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>위반 유형</th><th>1회</th><th>2회</th><th>3회 이상</th></tr></thead>
+          <tbody>
+            <tr><td>교습비등 <strong>미표시</strong></td><td>과태료 50만 원 · 벌점 10점</td><td>과태료 100만 원 · 벌점 20점</td><td>과태료 200만 원 · 벌점 30점</td></tr>
+            <tr><td>교습비등 <strong>거짓 표시</strong></td><td>과태료 100만 원 · 벌점 10점</td><td>과태료 200만 원 · 벌점 20점</td><td>과태료 300만 원 · 벌점 30점</td></tr>
+            <tr><td>교습비등 <strong>부분 표시</strong></td><td>벌점 5점</td><td>벌점 10점</td><td>벌점 15점</td></tr>
+            <tr><td>등록(신고)증명서 내용(번호·명칭·교습과정) <strong>미표시·거짓</strong></td><td>벌점 10점</td><td>벌점 20점</td><td>벌점 30점</td></tr>
+            <tr><td>등록(신고)증명서 내용 <strong>부분 표시</strong></td><td>벌점 5점</td><td>벌점 10점</td><td>벌점 15점</td></tr>
+            <tr><td>거짓·과대 광고</td><td>과대 벌점 20점 / 거짓 벌점 35점</td><td>과대 벌점 40점</td><td>등록말소·교습정지 가능</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">※ 벌점 기준은 시·도 조례·교육규칙에 따라 다를 수 있습니다. 교습비등 표시 위반과 등록(신고)증명서 내용 표시 위반은 벌점이 각각 부여되며, 과태료는 교습비등 표시 위반에만 부과됩니다. 현수막(배너)·판촉물은 교습비등 적시 의무에서 제외되지만 거짓·과대광고는 지도·점검 대상입니다. 선행학습 유발 광고는 공교육정상화법 제8조④로 금지됩니다. 정확한 기준은 관할 교육지원청에 확인하세요.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= TOOL ======================= -->
+<section class="block" id="tool">
+  <div class="wrap">
+    <div class="sec-head no-print">
+      <div class="eyebrow">Free self-check</div>
+      <h2>무료 학원 광고 자가진단 <span style="color:#047857">(0원)</span></h2>
+      <p>학원 정보와 광고 문구를 붙여넣으면, 필수 표시 4항목 누락과 과대·거짓·선행학습 유발 표현을 자동으로 찾아내고 <strong>고칠 수 있는 문구</strong>까지 제안합니다. 입력 내용은 외부 서버로 전송·저장되지 않고 <strong>브라우저 내부(Client-side JavaScript)에서만</strong> 처리됩니다.</p>
+    </div>
+    <div class="position-note no-print">
+      <strong>이 도구의 성격:</strong> 교육지원청 공개 점검 기준과 학원법 제15조에 따른 표시사항 누락·금지표현을 확인하는 <strong>참고용 실무 점검</strong> 도구입니다. 법률 자문이 아니며, 과태료·행정처분을 보장하거나 면제하지 않습니다. 최종 판단은 관할 교육지원청에 확인하세요.
+    </div>
+
+    <div class="tool-shell">
+      <div class="tool-top no-print">
+        <h3>1분 자가진단 입력</h3>
+        <div style="display:flex; gap:8px; flex-wrap:wrap">
+          <span class="pill">법령 기준일 2026-12-20</span>
+          <span class="pill pill-green">입력값 서버 전송 없음</span>
+        </div>
+      </div>
+      <div class="tool-body no-print">
+        <div class="form-grid">
+          <div class="field">
+            <span class="flabel">기관 구분</span>
+            <div class="seg" role="radiogroup" aria-label="기관 구분">
+              <label><input type="radio" name="orgType" value="hagwon" checked><span>학원</span></label>
+              <label><input type="radio" name="orgType" value="gyoseupso"><span>교습소</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="inName">등록 명칭 <span class="hint">(등록증명서에 적힌 그대로)</span></label>
+            <input type="text" id="inName" placeholder="예: 한빛보습학원" autocomplete="off">
+          </div>
+          <div class="field full">
+            <label for="inRegNo">등록(신고)번호 <span class="hint">(관할 교육지원청 + 등록/신고 + 제○○호)</span></label>
+            <input type="text" id="inRegNo" placeholder="예: 서울특별시강동송파교육지원청 등록 제1234호" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="inCourses">교습과정·교습과목 <span class="hint">(쉼표로 구분)</span></label>
+            <input type="text" id="inCourses" placeholder="예: 중등 수학, 고등 수학" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="inTuition">교습비등 <span class="hint">(등록 금액 그대로)</span></label>
+            <input type="text" id="inTuition" placeholder="예: 중등수학 주3회 각90분 월 250,000원" autocomplete="off">
+          </div>
+          <div class="field full">
+            <label for="inAdText">실제 광고 문구 붙여넣기 <span class="hint">(블로그·인스타·네이버 플레이스 소개글·배너 문구 등)</span></label>
+            <textarea id="inAdText" placeholder="학원 블로그·인스타그램·네이버 플레이스 소개글 등에 실제로 쓴 문구를 그대로 붙여넣으세요.&#10;※ 학생·학부모 이름, 연락처 등 개인정보는 지우고 붙여넣어 주세요."></textarea>
+            <div class="sample-row">
+              <span class="lbl">샘플로 먼저 테스트:</span>
+              <button type="button" class="btn btn-sm btn-sample-bad" id="btnSampleBad"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"></path><path d="M12 10v4"></path><path d="M12 17h.01"></path></svg>위반 다수 샘플 불러오기</button>
+              <button type="button" class="btn btn-sm btn-sample-good" id="btnSampleGood"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>양호 샘플 불러오기</button>
+              <button type="button" class="btn btn-sm btn-ghost" id="btnClear">지우기</button>
+            </div>
+          </div>
+        </div>
+        <div id="formError" class="inline-error" hidden></div>
+        <div class="run-row">
+          <button type="button" class="btn btn-primary" id="btnRun">1분 무료 자가진단 시작</button>
+          <span class="touch-note">결과는 참고용이며, 최종 판단은 관할 교육지원청에 확인하세요.</span>
+        </div>
+        <p class="touch-note">※ 모든 계산은 지금 보고 계신 브라우저 안에서만 이루어집니다. 입력 데이터는 외부 서버로 전송·저장되지 않으며 브라우저 내부(Client-side JavaScript)에서만 처리됩니다.</p>
+      </div>
+
+      <!-- ===== RESULTS ===== -->
+      <div id="results" hidden aria-live="polite">
+        <div class="result-card">
+          <div class="grade-banner" id="gradeBanner">
+            <div class="grade-main">
+              <div class="grade-circle"><b id="gradeLabel">위험</b><span id="gradeScore">0점</span></div>
+              <div class="grade-text">
+                <h3 id="gradeHeadline"></h3>
+                <p id="gradeSummary"></p>
+                <div class="grade-chips" id="gradeChips"></div>
+              </div>
+            </div>
+          </div>
+          <div class="result-body">
+            <div class="res-sec">
+              <h4>① 필수 표시 4항목 점검</h4>
+              <div class="req-grid" id="reqGrid"></div>
+            </div>
+            <div class="res-sec">
+              <h4>② 발견 사항 및 수정 가이드 <span id="findingCount" style="font-weight:600;color:#7c879b;font-size:13px"></span></h4>
+              <div id="findingList"></div>
+            </div>
+            <div class="res-sec">
+              <h4>③ 바로 붙여넣는 안전 표시 블록</h4>
+              <div class="safe-block-wrap">
+                <pre id="safeBlockText"></pre>
+                <div class="safe-actions">
+                  <button type="button" class="btn btn-copy" id="btnCopyBlock">표시 블록 복사</button>
+                  <button type="button" class="btn btn-copy" id="btnCopyOneLine">한 줄 예시 복사</button>
+                </div>
+              </div>
+              <div id="oneLineWrap" style="margin-top:10px; font-size:13px; color:#475569;"></div>
+            </div>
+            <div class="res-sec">
+              <h4>④ 안전 광고 문구 예시</h4>
+              <div class="example-ad" id="safeAdExample"></div>
+            </div>
+            <div class="btn-row no-print">
+              <button type="button" class="btn btn-ghost" id="btnCopyReport">진단 리포트 전체 복사</button>
+              <button type="button" class="btn btn-ghost" id="btnPrint">결과 인쇄 · PDF로 저장</button>
+              <button type="button" class="btn btn-ghost" id="btnReset">새로 진단하기</button>
+              <button type="button" class="btn btn-ghost" id="btnGoKit">정밀 점검(시정 키트) 안내 보기 →</button>
+            </div>
+            <div class="res-foot">
+              ※ 본 도구는 법률 자문이 아니며 교육지원청 점검 기준 참고용 자가진단 도구입니다. 검사 결과 "지적 없음"이 적법을 보장하지 않으며, 최종 판단은 관할 교육지원청에 확인하세요. 과태료·벌점 기준은 서울 일부 교육지원청 공개 자료(2025~2026) 기준으로 시·도별로 다를 수 있습니다.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PRICING ======================= -->
+<section class="block no-print" id="pricing">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Pricing</div>
+      <h2>가격 · 패키지 <span style="font-size:15px;font-weight:600;color:var(--muted)">— 학원 마케팅 대행사 월 19.9만~180만 원 대신</span></h2>
+      <p>무료 자가진단으로 부족한 부분은 <strong>사람이 직접 검토하는 시정 키트</strong>로 보완하고, 매달 자동으로 점검받고 싶은 학원은 <strong>모니터링 SaaS</strong> 사전 알림을 신청하세요.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card">
+        <h3>무료 자가진단</h3>
+        <div class="price">0원</div>
+        <p class="price-desc">지금 이 페이지에서 바로 · 가입 없음</p>
+        <ul>
+          <li>필수 표시 4항목 누락·형식 점검</li>
+          <li>과대·거짓·선행학습 유발 표현 검출</li>
+          <li>항목별 수정 가이드 + 대체 문구</li>
+          <li>안전 표시 블록 · 광고 문구 예시 복사</li>
+        </ul>
+        <a class="btn btn-ghost" href="#tool">지금 무료 진단하기</a>
+      </div>
+
+      <div class="price-card featured">
+        <span class="ribbon">추천 · 1회 완료형</span>
+        <h3>광고 표시 시정 키트</h3>
+        <div class="price">99,000원 <small>/ 1회</small></div>
+        <p class="price-desc">플레이스·블로그·인스타·홈페이지·전단 등 광고물 최대 10건 정밀 점검</p>
+        <ul>
+          <li>항목별 누락·불일치·위험 표현 + 근거 조항 + 예상 처분</li>
+          <li>채널별 그대로 붙여넣는 수정 문구</li>
+          <li>교습비등 고시 블록(게시용 문구) 제공</li>
+          <li>PDF 시정 리포트 · 1회 재점검 포함 · 2영업일 납품</li>
+          <li>과태료 1차(50만~100만 원)의 1/5~1/10 비용</li>
+        </ul>
+        <button type="button" class="btn btn-primary js-kit-cta" data-plan="kit">시정 키트 신청 · 상담 (데모)</button>
+      </div>
+
+      <div class="price-card">
+        <h3>모니터링 SaaS <span class="demo-flag">출시 준비 중</span></h3>
+        <div class="price">월 39,000원~ <small>/ 사전 알림</small></div>
+        <p class="price-desc">매달 자동으로 광고 표시를 점검하는 구독형 서비스</p>
+        <div class="sub-tier"><span><b>Lite</b> · 월 39,000원</span><span>월 10건 점검 · 고시 블록 · 월간 리포트</span></div>
+        <div class="sub-tier"><span><b>Pro</b> · 월 79,000원</span><span>월 30건 · 교습비 변경 알림 · 전 채널</span></div>
+        <ul>
+          <li>나이스 등록정보와 광고 표시 대조(개발 예정)</li>
+          <li>교습비 변경 시 표시 문구 업데이트 알림</li>
+          <li>월간 PDF 점검 리포트</li>
+        </ul>
+        <button type="button" class="btn btn-ghost js-kit-cta" data-plan="saas">사전 알림 신청 →</button>
+      </div>
+    </div>
+    <p class="pricing-note">※ 표시 가격은 0원 시제품(데모) 기준의 제안 가격이며, 정식 등록 시 세부 범위·부가세 표시와 함께 확정됩니다. 본 페이지는 실제 결제를 받지 않습니다.</p>
+
+    <!-- Waitlist demo form -->
+    <div class="waitlist" id="waitlist">
+      <h3>사전 알림 신청 <span class="demo-flag">데모 UI · 실제 전송 없음</span></h3>
+      <p class="wl-desc">아래 폼은 데모용입니다. 제출해도 <strong>어디에도 전송·저장되지 않으며</strong>, 확인 모달만 표시됩니다. 실제 연락처 등 개인정보는 입력하지 마세요.</p>
+      <form id="waitlistForm" novalidate>
+        <div class="wl-grid">
+          <div class="field">
+            <label for="wlAcademy">학원·교습소 명칭 (선택)</label>
+            <input type="text" id="wlAcademy" placeholder="예: 한빛보습학원" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="wlPlan">관심 상품 *</label>
+            <select id="wlPlan">
+              <option value="">선택해 주세요</option>
+              <option value="kit">시정 키트 (99,000원 · 1회) 상담</option>
+              <option value="saas-lite">모니터링 SaaS Lite (월 39,000원) 사전 알림</option>
+              <option value="saas-pro">모니터링 SaaS Pro (월 79,000원) 사전 알림</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="wlContact">연락처 (이메일 또는 전화, 선택 · 데모이므로 실제 정보 입력 금지)</label>
+            <input type="text" id="wlContact" placeholder="데모 입력 예: test@example.com" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="wlNote">하고 싶은 말 (선택)</label>
+            <input type="text" id="wlNote" placeholder="예: 블로그 12건 점검 희망" autocomplete="off">
+          </div>
+        </div>
+        <div class="consent-row">
+          <input type="checkbox" id="wlConsent" name="wlConsent">
+          <label for="wlConsent"><span class="req">[필수]</span> 개인정보 수집·이용에 동의합니다. <span style="color:#64748b">— 수집 항목: 관심 상품, 연락처(선택 입력), 메모(선택 입력) / 수집·이용 목적: 사전 알림 안내 / 보유 기간: 서비스 오픈 안내 완료 시까지. 동의를 거부할 수 있으나 사전 알림 신청이 제한됩니다. ※ 본 데모 페이지에서는 체크 여부와 무관하게 어떤 정보도 전송·저장되지 않습니다.</span></label>
+        </div>
+        <div id="wlError" class="inline-error" hidden></div>
+        <div class="run-row">
+          <button type="submit" class="btn btn-primary">사전 알림 신청 (데모 확인)</button>
+          <span class="touch-note">실제 서비스 오픈 시 이 폼이 개인정보 수집·이용 동의 절차와 함께 실제 접수로 연결됩니다.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer no-print">
+  <div class="wrap">
+    <div class="disclaimer-box">
+      <strong>법적 고지 및 이용 안내</strong><br>
+      본 페이지와 자가진단 도구는 <strong>교육지원청 공개 점검 기준과 학원법 제15조에 따른 표시사항 누락·금지표현을 확인하는 참고용 실무 점검 도구</strong>이며, <strong>법률 자문이 아닙니다.</strong> 진단 결과는 입력하신 문구를 바탕으로 한 자동 분석 참고 자료로, 법적 효력이나 행정처분의 결과를 보장·면제하지 않습니다. "지적 없음"이 적법을 의미하지 않으며, 최종 판단은 관할 교육지원청 학원 담당 부서나 전문가에게 확인하세요. 본 페이지는 0원 시제품(데모)으로 실제 결제·수집·발송 기능이 없으며, 입력 데이터는 브라우저 내부에서만 처리되고 외부 서버로 전송·저장되지 않습니다. 외부 이미지·유료 웹폰트를 사용하지 않고 시스템 기본 폰트와 직접 작성한 SVG 아이콘만 사용합니다.
+    </div>
+    <div class="foot-grid">
+      <div>
+        <h4>근거 법령·자료 (2026-12-20 확인)</h4>
+        <ul>
+          <li>「학원의 설립·운영 및 과외교습에 관한 법률」 제15조③(광고 표시 의무)·제15조④(거짓 표시 금지)·제15조의2①(명칭)·제17조①9호(과대·거짓 광고)·제23조(과태료)</li>
+          <li>같은 법 시행령 제16조의3(광고 표시 사항: 등록·신고 번호, 명칭, 교습과정·교습과목)·별표 5(과태료 부과기준)</li>
+          <li>「공교육 정상화 촉진 및 선행교육 규제에 관한 특별법」 제8조④(선행학습 유발 광고 금지)</li>
+          <li>「표시·광고의 공정화에 관한 법률」 제3조(거짓·과장, 기만, 부당비교, 비방 금지)</li>
+          <li>교육부 「학원 등의 광고 관련 가이드라인」(2017.8), 서울특별시교육청 및 교육지원청 학원 안내(2025~2026)</li>
+        </ul>
+      </div>
+      <div>
+        <h4>주요 출처</h4>
+        <ul>
+          <li><a href="https://www.newsis.com/view/NISX20260929_0003806339" target="_blank" rel="noopener">뉴시스 2026-09-29 — 광고 위반 적발 2,051건, 과태료 2,278건·30억 3,729만 원</a></li>
+          <li><a href="https://thesegye.com/news/view/1065586432717468" target="_blank" rel="noopener">세계타임즈 2026-11-19 — 서울 중부 708곳 중 413곳 시정</a></li>
+          <li><a href="https://www.kyobit.com/news/articleView.html?idxno=5033" target="_blank" rel="noopener">교육을 비추다 2026-04-21 — 서울 730곳 점검 228건 적발</a></li>
+          <li><a href="https://www.donga.com/news/Society/article/all/20260421/133781324/1" target="_blank" rel="noopener">동아일보 2026-04-21 — 과태료 상한 1,000만 원 상향 추진</a></li>
+          <li><a href="http://bbedu.sen.go.kr/CMS/adminfo/adminfo03/adminfo0301/1345781_4973.html" target="_blank" rel="noopener">서울 북부교육지원청 — 광고 관련 준수사항(2025-02-21)</a></li>
+          <li><a href="http://gdspedu.sen.go.kr/CMS/civilapp/civilapp01/civilapp0105/civilapp010507/index.html" target="_blank" rel="noopener">강동송파교육지원청 — 2026년 주요 위반사항 안내</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 학원광고 안심체크(가칭) — 0원 시제품 랜딩페이지. 본 페이지의 브랜드명·가격·폼은 시제품 제안 내용입니다.</div>
+  </div>
+</footer>
+
+<!-- ======================= MODAL ======================= -->
+<div class="modal-overlay no-print" id="modalOverlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3><span class="modal-ico" id="modalIco">✓</span><span id="modalTitle">확인</span></h3>
+    <div class="m-body" id="modalBody"></div>
+    <div class="m-actions"><button type="button" class="btn btn-primary btn-sm" id="modalClose">확인</button></div>
+  </div>
+</div>
+
+<script>
+/* ================= ENGINE:START =================
+   순수 진단 로직(HTML/DOM 의존 없음). 테스트는 이 블록을 추출해 실행합니다.
+   ES5 문법만 사용합니다. */
+var AcademyAdEngine = (function () {
+  "use strict";
+
+  var DISCLAIMER = "본 도구는 교육지원청 공개 점검 기준과 학원법 제15조에 따른 표시사항 누락·금지표현을 확인하는 참고용 실무 점검 도구이며, 법률 자문이 아닙니다. 결과는 참고용이며, 최종 판단은 관할 교육지원청에 확인하세요.";
+
+  var TYPE_LABEL = { hagwon: "학원", gyoseupso: "교습소", personal: "개인과외교습자" };
+
+  var STATUS_LABEL = { ok: "표시됨", partial: "일부 표시·형식 확인", missing: "누락", mismatch: "불일치 의심" };
+  var SEV_LABEL = { high: "위험", mid: "주의", low: "참고" };
+  var GRADE_META = {
+    danger: { label: "위험", headline: "지금 바로 수정이 필요합니다", cls: "danger" },
+    caution: { label: "주의", headline: "수정 후 게시를 권장합니다", cls: "caution" },
+    safe: { label: "안전", headline: "현재 광고는 필수 표시가 갖춰져 있습니다", cls: "safe" }
+  };
+
+  var SUBJECT_WORDS = ["수학", "영어", "국어", "과학", "사회", "논술", "독서", "한국사", "역사", "피아노", "음악", "미술", "체육", "태권도", "무용", "발레", "코딩", "프로그래밍", "컴퓨터", "바둑", "한자", "일본어", "중국어", "회화", "토익", "토플", "내신", "수능", "보습", "검정고시", "제과", "제빵", "미용", "요리", "주산", "속셈", "경시", "영재", "바이올린", "드럼", "성악", "댄스", "스피치", "글쓰기", "사고력", "연산", "파닉스", "리딩", "문법", "물리", "화학", "생명과학", "지구과학", "경제", "심리", "진로", "인문", "디자인", "드로잉", "만화", "웹툰", "영상", "사진", "요가", "필라테스", "체스"];
+
+  var GENERIC_PREFIXES = ["우리", "저희", "이", "그", "해당", "운영", "아래", "위", "지역", "동네", "근처", "주변", "같은", "모든", "각", "타", "다른", "기존", "새", "새로운", "본", "소규모", "대형", "유명", "교습", "전문", "종합", "단과", "속성", "기숙", "온라인", "화상", "모집", "신규", "개설", "등록", "인근", "방과후"];
+
+  /* ---------- 문자열·숫자 유틸 ---------- */
+  function normalizeSpace(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+  function compact(s) { return String(s == null ? "" : s).replace(/\s+/g, "").toLowerCase(); }
+
+  function fmtWon(n) {
+    var s = String(Math.round(n));
+    return s.replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "원";
+  }
+
+  function parseAmounts(text) {
+    var out = [], s = String(text || ""), re, m, n, unit;
+    re = /(\d[\d,]*(?:\.\d+)?)\s*(만\s*원|만|원)/g;
+    while ((m = re.exec(s)) !== null) {
+      n = parseFloat(m[1].replace(/,/g, ""));
+      if (isNaN(n)) continue;
+      unit = m[2].replace(/\s+/g, "");
+      if (unit.indexOf("만") === 0) n = n * 10000;
+      n = Math.round(n);
+      if (n >= 1000) out.push(n);
+    }
+    return out;
+  }
+
+  function uniqueNums(arr) {
+    var out = [], i;
+    for (i = 0; i < arr.length; i++) { if (out.indexOf(arr[i]) === -1) out.push(arr[i]); }
+    return out;
+  }
+
+  function intersectNums(a, b) {
+    var out = [], i;
+    for (i = 0; i < a.length; i++) { if (b.indexOf(a[i]) !== -1 && out.indexOf(a[i]) === -1) out.push(a[i]); }
+    return out;
+  }
+
+  /* ---------- 등록·신고 번호 ---------- */
+  function findRegEntries(text) {
+    var s = String(text || ""), m, out = [], seen = {}, pats, i;
+    pats = [
+      /제\s*(\d{1,6})(?:\s*-\s*(\d{1,6}))?\s*호/g,
+      /(?:등록|신고)\s*(?:번호)?\s*[:：]?\s*(?:제\s*)?(\d{1,6})(?:\s*-\s*(\d{1,6}))?\s*호?/g
+    ];
+    for (i = 0; i < pats.length; i++) {
+      pats[i].lastIndex = 0;
+      while ((m = pats[i].exec(s)) !== null) {
+        var num = m[1] + (m[2] ? "-" + m[2] : "");
+        var key = m.index + ":" + num;
+        if (!seen[key]) { seen[key] = true; out.push({ num: num, index: m.index, text: m[0] }); }
+      }
+    }
+    return out;
+  }
+
+  function inputRegDigits(regNo) {
+    var m = String(regNo || "").match(/(\d{1,6})(?:\s*-\s*(\d{1,6}))?/);
+    if (!m) return "";
+    return m[1] + (m[2] ? "-" + m[2] : "");
+  }
+
+  /* ---------- 명칭 후보 추출 ---------- */
+  function findAcademyNames(text) {
+    var s = String(text || ""), out = [], m, re;
+    re = /([가-힣A-Za-z0-9]{2,20})\s*(학원|교습소|독서실)/g;
+    while ((m = re.exec(s)) !== null) {
+      var full = m[0].replace(/\s+/g, " ").trim();
+      var prefix = m[1];
+      if (GENERIC_PREFIXES.indexOf(prefix) !== -1) continue;
+      if (out.indexOf(full) === -1) out.push(full);
+    }
+    return out;
+  }
+
+  function findHakwonMentionsForGyoseupso(text) {
+    var s = String(text || "");
+    s = s.replace(/학원법|학원의\s*설립|학원\s*광고|학원\s*·\s*교습소|학원\s*및\s*교습소|학원생|학원비|학원\s*관계자|학원\s*측|학원\s*업계/g, " ");
+    var out = [], m, re = /([가-힣A-Za-z0-9]{2,20})\s*학원/g;
+    while ((m = re.exec(s)) !== null) {
+      var prefix = m[1];
+      if (GENERIC_PREFIXES.indexOf(prefix) !== -1) continue;
+      var full = m[0].trim();
+      if (out.indexOf(full) === -1) out.push(full);
+    }
+    return out;
+  }
+
+  /* ---------- 교습과정 매칭 ---------- */
+  function splitList(s) {
+    var raw = String(s || "").split(/[,，、\/\n;]+/), out = [], i, t;
+    for (i = 0; i < raw.length; i++) { t = normalizeSpace(raw[i]); if (t) out.push(t); }
+    return out;
+  }
+
+  function matchCourseInAd(token, adCompact) {
+    var t = compact(token);
+    if (!t) return true;
+    if (adCompact.indexOf(t) !== -1) return true;
+    var t2 = t.replace(/(특강|정규반|반|과정|수업)$/g, "");
+    if (t2.length >= 2 && adCompact.indexOf(t2) !== -1) return true;
+    return false;
+  }
+
+  function detectSubjects(text) {
+    var s = String(text || ""), out = [], i;
+    for (i = 0; i < SUBJECT_WORDS.length; i++) {
+      if (s.indexOf(SUBJECT_WORDS[i]) !== -1 && out.indexOf(SUBJECT_WORDS[i]) === -1) out.push(SUBJECT_WORDS[i]);
+    }
+    return out;
+  }
+
+  /* ---------- 위험 표현 규칙 ----------
+     severity: high = 위험(과대·거짓 광고), mid = 주의, low = 참고
+     같은 cat 안에서 먼저 잡힌 구간과 겹치는 매치는 중복으로 처리하지 않음. */
+  var EXPR_RULES = [
+    { id: "absolutes_region", cat: "absolutes", label: "절대적·배타적 표현 (지역·범위 최상급)", sev: "high",
+      src: "(?:국내|전국|업계|동종|지역|서울|수도권|대한민국)\\s*(?:최고|최대|최초|제일|유일|최다|최강|1\\s*위|1\\s*등|상위)",
+      basis: "학원법 제17조①9호 · 표시광고법 제3조 · 교육부 「학원 등의 광고 관련 가이드라인」(2017.8)",
+      penalty: "과대광고: 벌점 20점(1차)·40점(2차) 후 등록말소 가능 / 거짓: 벌점 35점(1차)",
+      fix: "객관적으로 입증되는 자료가 없으면 삭제하세요. 수업 방식·교습과정·교습비 등 사실 정보로 대체하는 편이 안전합니다.",
+      swap: "예) '국내 유일' → '○○과목 소그룹 정규반 운영(정원 ○명)'" },
+    { id: "absolutes_word", cat: "absolutes", label: "절대적·배타적 표현 (최고·최초·유일·1위 등)", sev: "high",
+      src: "(?:최고|최대|최초|제일|유일무이|유일|최강|최다|최상위권?|최상급|최고급|넘버\\s*원|NO\\.?\\s*1|탑\\s*티어|압도적|독보적|일타|1\\s*타|1\\s*위|1\\s*등|전국\\s*1\\s*%|상위\\s*1\\s*%)",
+      basis: "학원법 제17조①9호 · 표시광고법 제3조 · 교육부 「학원 등의 광고 관련 가이드라인」(2017.8)",
+      penalty: "과대광고: 벌점 20점(1차)·40점(2차) 후 등록말소 가능 / 거짓: 벌점 35점(1차)",
+      fix: "'최고·최대·최초·제일·유일' 등 배타적 표현은 명백히 입증되거나 객관적 자료로 사실이 확인되고 경쟁사·소비자에게 피해를 주지 않는 경우에만 쓸 수 있습니다. 일반적으로는 삭제가 안전합니다.",
+      swap: "예) '최고의 강사진' → '강사 ○○○: ○○대 졸업, 지도 경력 ○년'(강사별 사실만 표기)" },
+    { id: "guarantee_score_up", cat: "guarantee", label: "성적 상승·등급 보장 표현", sev: "high",
+      src: "(?:성적|등급|점수|석차|내신)[^\\n.!?]{0,8}(?:무조건|반드시|급상승|수직\\s*상승|수직상승|보장|확정|쉽게\\s*오|올라간)",
+      basis: "학원법 제17조①9호 · 표시광고법 제3조 (수강효과 과장)",
+      penalty: "과대광고: 벌점 20점(1차) / 거짓: 벌점 35점(1차) · 등록말소·교습정지 가능",
+      fix: "'성적 무조건 상승', '1등급 보장' 같은 수강효과 보장 표현은 삭제하고, 수업 구성·교습시간·피드백 방식 등 사실 정보로 설명하세요.",
+      swap: "예) '성적 무조건 상승' → '주○회 수업 + 월○회 개별 피드백, 수업 후 오답 노트 제공'" },
+    { id: "guarantee_rate", cat: "guarantee", label: "합격률·성적·취업률 보장 표현", sev: "high",
+      src: "(?:합격률?|성적|등급|점수|취업률?|진학률?|만점)\\s*(?:이|은|을|는)?\\s*(?:100\\s*%|백\\s*프로|무조건|반드시|전원|보장|확정|최고|1\\s*위)",
+      basis: "학원법 제17조①9호 · 표시광고법 제3조 · 교육부 「학원 등의 광고 관련 가이드라인」(2017.8)",
+      penalty: "과대광고: 벌점 20점(1차)·40점(2차) 후 등록말소 가능 / 거짓: 벌점 35점(1차)",
+      fix: "실적은 기준(연도·기간·수강생 수·중복 합격 여부)을 함께 밝힌 실제 자료로만 표시하세요. 보장·100% 표현은 삭제하세요.",
+      swap: "예) '합격률 100%' → '2026학년도 ○○고 합격 ○명(수강생 ○명 기준, 2026년 2월 기준)'" },
+    { id: "guarantee_100", cat: "guarantee", label: "100% 합격·보장 표현", sev: "high",
+      src: "(?:100\\s*%|백\\s*프로)\\s*(?:합격|취업|진학|성적|향상|상승|보장|만점|1\\s*등급|등급|상위권|환급)",
+      basis: "학원법 제17조①9호 · 표시광고법 제3조 · 교육부 「학원 등의 광고 관련 가이드라인」(2017.8)",
+      penalty: "과대광고: 벌점 20점(1차)·40점(2차) 후 등록말소 가능 / 거짓: 벌점 35점(1차)",
+      fix: "'100% 합격·취업 보장' 등은 교육부 가이드라인이 드는 대표적 과대광고 사례입니다. 삭제하고 실제 실적(기준 명시)만 남기세요.",
+      swap: "예) '100% 취업 보장' → '최근 3년 취업 ○명(수료생 ○명 중, ○○년 ○월 기준)'" },
+    { id: "guarantee_brand", cat: "guarantee", label: "특정 학교·대학 합격 보장 표현", sev: "high",
+      src: "(?:특목고|자사고|외고|국제고|과학고|영재학교|특성화고|명문대|의대|약대|치대|서울대|SKY|스카이)[^\\n.!?]{0,12}(?:전원|100\\s*%|무조건|보장|전부|모두)",
+      basis: "학원법 제17조①9호 · 표시광고법 제3조 (진학 실적 거짓·과장)",
+      penalty: "과대광고: 벌점 20점(1차) / 거짓: 벌점 35점(1차) · 등록말소·교습정지 가능",
+      fix: "합격 실적은 실제 수강생 기준·연도·인원·중복 합격 여부를 함께 표시하세요. '전원 합격' 보장 표현은 삭제하세요.",
+      swap: "예) '특목고 전원 합격' → '2026학년도 특목고 합격 ○명(수강생 ○명 중, 2026년 2월 기준)'" },
+    { id: "guarantee_brand_rev", cat: "guarantee", label: "전원 합격·진학 보장 표현", sev: "high",
+      src: "(?:전원|100\\s*%|무조건)\\s*(?:합격|진학)[^\\n.!?]{0,10}(?:특목고|명문대|의대|서울대|고려대|연세대)",
+      basis: "학원법 제17조①9호 · 표시광고법 제3조 (진학 실적 거짓·과장)",
+      penalty: "과대광고: 벌점 20점(1차) / 거짓: 벌점 35점(1차) · 등록말소·교습정지 가능",
+      fix: "합격 실적은 실제 수강생 기준·연도·인원을 함께 표시하고, 보장 표현은 삭제하세요.",
+      swap: "예) '전원 합격' → '합격 ○명(수강생 ○명 중, ○○년 ○월 기준)'" },
+    { id: "guarantee_must", cat: "guarantee", label: "무조건·전원 합격 표현", sev: "high",
+      src: "(?:무조건|반드시|전원|모두|100\\s*%)\\s*(?:합격|취업|진학|1\\s*등급|만점|성공|상위권)",
+      basis: "학원법 제17조①9호 · 표시광고법 제3조 · 교육부 「학원 등의 광고 관련 가이드라인」(2017.8)",
+      penalty: "과대광고: 벌점 20점(1차) / 거짓: 벌점 35점(1차) · 등록말소·교습정지 가능",
+      fix: "결과를 보장하는 표현은 객관적 근거가 없으면 과대·거짓 광고에 해당합니다. 삭제하세요.",
+      swap: "예) '무조건 합격' → '합격 ○명 배출(수강생 ○명 중, ○○년 기준)'" },
+    { id: "prereq_middle", cat: "prereq", label: "선행학습 유발 표현 (상위 학년 과정)", sev: "mid",
+      src: "(?:중\\s*[1-3]|중학생|예비\\s*중\\s*1)[^\\n.!?]{0,14}(?:수\\s*[ⅠI1２2]|수학\\s*[12]|수능\\s*대비|고교\\s*[0-9]?\\s*년|고등\\s*수학|미적분|기하|고\\s*1\\s*과정|고등\\s*과정)",
+      basis: "공교육정상화법 제8조④ (학원·교습소·개인과외교습자의 선행학습 유발 광고 금지)",
+      penalty: "행정지도·시정 요구 대상 (교육청 지침)",
+      fix: "해당 학년 교육과정 범위 안의 표현으로 바꾸세요.",
+      swap: "예) '중1부터 수1·수2 선행' → '중등 수학 교육과정(중1~중3) 학년별 과정'" },
+    { id: "prereq_elementary", cat: "prereq", label: "선행학습 유발 표현 (초등·유아 대상)", sev: "mid",
+      src: "(?:초등|초\\s*[1-6]|유아|7\\s*세|4\\s*세)[^\\n.!?]{0,10}(?:의대|고시|수능|내신\\s*1\\s*등급|중등\\s*수학|선행)",
+      basis: "공교육정상화법 제8조④ (선행학습 유발 광고 금지)",
+      penalty: "행정지도·시정 요구 대상 (교육청 지침)",
+      fix: "해당 학년 교육과정 범위 안의 표현으로 바꾸세요.",
+      swap: "예) '초등의대반' → '초등 고학년 수학 심화반(교육과정 내)'" },
+    { id: "prereq_advanced", cat: "prereq", label: "선행학습 유발 표현 (영재·특목 대비)", sev: "mid",
+      src: "(?:영재원|영재교|영재학교|과학고|과고|외고|국제고|자사고)[^\\n.!?]{0,10}(?:대비|예비\\s*반|예비반|준비\\s*반|준비반|커리큘럼|입시\\s*준비|예비)",
+      basis: "공교육정상화법 제8조④ · 교육부 선행학습 유발 광고 사례(2017)",
+      penalty: "행정지도·시정 요구 대상 (교육청 지침)",
+      fix: "영재원·특목고 '대비'를 내건 초·중등 과정 표현은 선행학습 유발 광고 사례로 지적됩니다. 학년 교육과정 기준 표현으로 바꾸세요.",
+      swap: "예) '외고 대비 예비반' → '중등 영어 심화 과정(교육과정 내)'" },
+    { id: "prereq_urgency", cat: "prereq", label: "선행학습 유발·불안 조성 표현", sev: "mid",
+      src: "(?:시작|준비)\\s*해야\\s*(?:늦지\\s*않|뒤처|안\\s*됩)|(?:늦으면|늦었|뒤처|뒤쳐)[^\\n.!?]{0,10}(?:안\\s*됩|안되|집니다|위험)",
+      basis: "공교육정상화법 제8조④ · 교육부 선행학습 유발 및 과장 광고 사례",
+      penalty: "행정지도·시정 요구 대상 (교육청 지침)",
+      fix: "학부모의 불안을 자극해 선행학습을 유도하는 표현은 삭제하세요.",
+      swap: "예) '지금 시작해야 늦지 않습니다' → '학년별 교육과정에 맞춘 정규반 운영'" },
+    { id: "compare", cat: "compare", label: "부당 비교·비방 표현", sev: "mid",
+      src: "(?:타\\s*학원|다른\\s*학원|경쟁\\s*학원|타\\s*업체|타사|다른\\s*선생님)[^\\n.!?]{0,12}(?:보다|달리|와는|에\\s*비해|압도|우위|차이)",
+      basis: "학원법 제17조①9호 · 표시광고법 제3조(부당한 비교·비방 광고 금지)",
+      penalty: "행정지도 ~ 과대광고 벌점 대상",
+      fix: "타 학원과의 비교 문구는 삭제하고 본원의 교습과정·수업 방식·강사 정보만 사실대로 안내하세요.",
+      swap: "예) '타 학원보다 빠른 성적 향상' → '주○회 소그룹 수업, 1인 개별 피드백'" },
+    { id: "instructor", cat: "compare", label: "강사 경력·학력 단정 표현", sev: "mid",
+      src: "(?:강사|선생님|교사)[^\\n.!?]{0,10}(?:전원|모두|100\\s*%|올)\\s*(?:서울대|연세대|고려대|SKY|S대|연대|고대|의대|박사|석사)\\s*(?:출신|졸업|교수)",
+      basis: "학원법 제17조①9호 · 표시광고법 제3조 (소속 강사 학력·경력 허위 광고)",
+      penalty: "과대광고 벌점 대상",
+      fix: "강사별 실제 학력·경력만 정확히 표기하고, 증빙을 보관하세요.",
+      swap: "예) '강사 전원 S대 출신' → '강사 ○○○: ○○대 ○○학과 졸업'" },
+    { id: "award", cat: "award", label: "수상·추천·인증 표현 (증빙 확인 필요)", sev: "mid",
+      src: "(?:대통령|국무총리|장관|교육감|시장|도지사)\\s*(?:표창|상|상장)|(?:언론사|방송사|신문)[^\\n.!?]{0,6}(?:선정|수상|추천)|(?:정부|교육부|교육청)[^\\n.!?]{0,8}(?:인증|추천|우수\\s*학원\\s*선정)",
+      basis: "학원법 제17조①9호 · 표시광고법 제3조 (수상·추천 허위 광고)",
+      penalty: "증빙 없을 시 과대·거짓 광고 벌점 대상",
+      fix: "수상·선정 사실은 기관명·연도·공식 명칭을 정확히 쓰고 증빙을 보관하세요. 증빙이 없으면 삭제하세요.",
+      swap: "예) '교육감 표창' → '○○년 ○○교육감 표창(상장번호·연도 확인)'" },
+    { id: "refund", cat: "refund", label: "환급·무료 조건 누락 표현", sev: "mid",
+      src: "(?:100\\s*%\\s*환급|무조건\\s*환급|전액\\s*환급\\s*보장|평생\\s*무료|수강료\\s*0\\s*원|0\\s*원\\s*수강)",
+      basis: "표시광고법 제3조(기만적 표시·광고 금지) · 학원법 제15조④",
+      penalty: "기만적 광고 해당 가능(시정명령 등)",
+      fix: "환급은 학원 게시표의 교습비등 반환기준에 따른 조건을 함께 표시하세요. 조건 없는 '100% 환급' 문구는 금지됩니다.",
+      swap: "예) '수강료 100% 환급' → '중도 해지 시 학원 게시표의 교습비등 반환기준에 따름'" },
+    { id: "anxiety", cat: "compare", label: "기만·불안 조성 표현", sev: "mid",
+      src: "따라오기만\\s*하면|만\\s*따라오면|책임지고\\s*(?:끝까지|합격|성적)|비법\\s*전수|상위권\\s*도약|성적\\s*역전\\s*보장",
+      basis: "표시광고법 제3조 · 학원법 제17조①9호",
+      penalty: "행정지도 ~ 과대광고 벌점 대상",
+      fix: "결과를 장담하거나 불안을 자극하는 문구는 삭제하고 수업 내용으로 설명하세요.",
+      swap: "예) '따라오기만 하면 됩니다' → '주○회 수업, 월○회 개별 피드백 제공'" }
+  ];
+
+  function overlaps(spans, s, e) {
+    var i;
+    for (i = 0; i < spans.length; i++) { if (s < spans[i][1] && e > spans[i][0]) return true; }
+    return false;
+  }
+
+  function runExprRules(text) {
+    var spansByCat = {}, findings = [], i;
+    for (i = 0; i < EXPR_RULES.length; i++) {
+      var rule = EXPR_RULES[i];
+      var re = new RegExp(rule.src, "g");
+      var m, ev = [], count = 0;
+      spansByCat[rule.cat] = spansByCat[rule.cat] || [];
+      while ((m = re.exec(text)) !== null) {
+        if (m[0] === "") { re.lastIndex++; continue; }
+        var s = m.index, e = m.index + m[0].length;
+        if (overlaps(spansByCat[rule.cat], s, e)) continue;
+        spansByCat[rule.cat].push([s, e]);
+        count++;
+        var phrase = normalizeSpace(m[0]);
+        if (ev.indexOf(phrase) === -1 && ev.length < 4) ev.push(phrase);
+      }
+      if (count > 0) {
+        findings.push({
+          id: "expr_" + rule.id, group: "expression", cat: rule.cat, severity: rule.sev,
+          title: rule.label, evidence: ev, matchCount: count,
+          detail: "위험 문구 " + count + "건 감지: \"" + ev.join("\", \"") + "\"" + (count > ev.length ? " 외" : ""),
+          basis: rule.basis, penalty: rule.penalty, fix: rule.fix, swap: rule.swap
+        });
+      }
+    }
+    return findings;
+  }
+
+  /* ---------- 안전 표시 블록 ---------- */
+  function buildSafeBlock(input) {
+    var type = (input.type === "gyoseupso") ? "gyoseupso" : (input.type === "personal" ? "personal" : "hagwon");
+    var word = (type === "gyoseupso") ? "신고" : "등록";
+    var name = normalizeSpace(input.name) || "[등록 명칭]";
+    var regNo = normalizeSpace(input.regNo) || ("[관할 교육지원청] " + word + " 제[번호]호");
+    var courses = normalizeSpace(input.courses) || "[교습과정·교습과목]";
+    var tuition = normalizeSpace(input.tuition) || "[교습비: 과목별 주○회 각○분 월○,○○○원]";
+    var blockLines = [
+      regNo + " " + name,
+      "교습과정: " + courses,
+      "교습비: " + tuition
+    ];
+    var oneLine = regNo + " " + name + " (" + tuition + ")";
+    return { text: blockLines.join("\n"), oneLine: oneLine };
+  }
+
+  /* ---------- 진단 메인 ---------- */
+  function diagnose(input) {
+    input = input || {};
+    var type = (input.type === "gyoseupso") ? "gyoseupso" : (input.type === "personal" ? "personal" : "hagwon");
+    var typeLabel = TYPE_LABEL[type];
+    var word = (type === "gyoseupso") ? "신고" : "등록";
+    var name = normalizeSpace(input.name);
+    var regNo = normalizeSpace(input.regNo);
+    var coursesRaw = normalizeSpace(input.courses);
+    var tuitionRaw = normalizeSpace(input.tuition);
+    var adText = String(input.adText == null ? "" : input.adText).trim();
+    var adCompact = compact(adText);
+    var findings = [];
+
+    /* ===== 1. 명칭 ===== */
+    var nameStatus = "ok", nameNote = "";
+    var acadNames = findAcademyNames(adText);
+    if (name) {
+      if (adCompact.indexOf(compact(name)) !== -1) {
+        nameStatus = "ok";
+        nameNote = "등록 명칭이 광고에 표시되어 있습니다.";
+      } else if (acadNames.length > 0) {
+        nameStatus = "mismatch";
+        nameNote = "등록 명칭 \"" + name + "\" 대신 광고에 \"" + acadNames.join("\", \"") + "\"이(가) 표시되어 있습니다.";
+        findings.push({
+          id: "req_name", group: "required", severity: "high",
+          title: "등록 명칭과 다른 명칭 사용 의심",
+          evidence: acadNames,
+          detail: "등록(신고)증명서의 명칭은 \"" + name + "\"인데, 광고에는 \"" + acadNames.join("\", \"") + "\"이(가) 보입니다. 광고에는 등록 명칭과 한 글자까지 같게 표시해야 합니다.",
+          basis: "학원법 제15조③ · 시행령 제16조의3 제2호 · 제15조의2①",
+          penalty: "등록(신고)증명서 내용 표시 위반: 벌점 10점(1차, 미표시·거짓) / 명칭 표기 위반 별도",
+          fix: "광고의 명칭을 등록(신고)증명서에 적힌 명칭 전체로 수정하세요.",
+          swap: "예) 광고 하단에 \"" + name + "\"을 그대로 표시"
+        });
+      } else {
+        nameStatus = "missing";
+        nameNote = "등록 명칭 \"" + name + "\"이(가) 광고에 보이지 않습니다.";
+        findings.push({
+          id: "req_name", group: "required", severity: "high",
+          title: "필수 표시 누락: 학원·교습소 명칭",
+          evidence: [],
+          detail: "광고에서 등록 명칭(\"" + name + "\")을 찾지 못했습니다.",
+          basis: "학원법 제15조③ · 시행령 제16조의3 제2호",
+          penalty: "등록(신고)증명서 내용 표시 위반: 벌점 10점(1차)·20점(2차)·30점(3차) [서울 일부 교육지원청 기준]",
+          fix: "광고 본문 또는 하단에 등록 명칭을 그대로 표시하세요.",
+          swap: "예) \"" + name + "\""
+        });
+      }
+    } else if (acadNames.length > 0) {
+      nameStatus = "ok";
+      nameNote = "광고에서 명칭으로 보이는 표현(\"" + acadNames[0] + "\")이 확인되었습니다. 등록 명칭과 정확히 같은지 확인하세요.";
+    } else {
+      nameStatus = "missing";
+      nameNote = "광고에 학원·교습소 명칭이 보이지 않습니다.";
+      findings.push({
+        id: "req_name", group: "required", severity: "high",
+        title: "필수 표시 누락: 학원·교습소 명칭",
+        evidence: [],
+        detail: "광고에서 학원·교습소 명칭(\"○○학원\"·\"○○교습소\")을 찾지 못했습니다. 위 입력란에 등록 명칭을 적으면 정확히 대조해 드립니다.",
+        basis: "학원법 제15조③ · 시행령 제16조의3 제2호",
+        penalty: "등록(신고)증명서 내용 표시 위반: 벌점 10점(1차) [서울 일부 교육지원청 기준]",
+        fix: "등록(신고)증명서에 적힌 명칭을 광고 하단에 그대로 표시하세요.",
+        swap: "예) \"○○교육지원청 " + word + " 제0000호 ○○" + typeLabel + "\""
+      });
+    }
+
+    if (name) {
+      if (!/(학원|교습소|독서실|개인과외교습자)$/.test(name)) {
+        findings.push({
+          id: "name_suffix", group: "name", severity: "low",
+          title: "명칭 표기 형식 확인",
+          detail: "등록 명칭은 고유명칭 뒤에 \"학원\"(학원) 또는 \"교습소\"(교습소)를 붙여 표시합니다. 입력하신 \"" + name + "\"이(가) 등록 명칭과 같은지 확인하세요.",
+          basis: "학원법 제15조의2①",
+          penalty: "명칭 표기 위반 시 벌점 10점(1차, 서울 일부 교육지원청 기준)",
+          fix: "등록(신고)증명서에 적힌 명칭 전체를 그대로 표시하세요.",
+          swap: "예) 고유명칭 + \"학원\" / 고유명칭 + \"교습소\""
+        });
+      }
+      if (/유치원/.test(name)) {
+        findings.push({
+          id: "name_school", group: "name", severity: "high",
+          title: "유치원 명칭 사용 의심",
+          detail: "학원·교습소 명칭에 학교·유치원 명칭(해당 외국어 명칭 포함)을 사용할 수 없습니다.",
+          basis: "학원법 제15조의2 · 교육청 명칭 사용 지침",
+          penalty: "유치원 명칭 사용: 벌점 20점, 과태료 300만 원(1차) [강동송파교육지원청 안내]",
+          fix: "등록된 명칭만 사용하세요.",
+          swap: "예) 등록 명칭 그대로 표기"
+        });
+      } else if (/(초등학교|중학교|고등학교|대학교|프리스쿨|킨더가르텐|킨더슐레|평생학습관|스쿨)/.test(name)) {
+        findings.push({
+          id: "name_school", group: "name", severity: "mid",
+          title: "학교·유사 명칭 사용 주의",
+          detail: "학원·교습소 명칭에 학교·유치원·프리스쿨·스쿨 등으로 오인될 수 있는 명칭 사용은 지도 대상입니다.",
+          basis: "학원법 제15조의2 · 교육청 명칭 사용 지침(고양교육지원청 안내 등)",
+          penalty: "표기 위반: 벌점 10점(1차) / 학교 명칭: 벌점 20점",
+          fix: "등록된 명칭만 사용하고, 유사 명칭이 등록되어 있다면 관할 교육지원청에 확인하세요.",
+          swap: "예) 등록 명칭 그대로 표기"
+        });
+      }
+      if (type === "gyoseupso" && /학원/.test(name)) {
+        nameStatus = (nameStatus === "ok") ? "mismatch" : nameStatus;
+        findings.push({
+          id: "name_gyoseupso_hakwon", group: "name", severity: "high",
+          title: "교습소 명칭에 '학원' 사용",
+          detail: "교습소는 명칭에 \"학원\"을 사용할 수 없습니다. 입력하신 명칭에 \"학원\"이 포함되어 있습니다.",
+          basis: "학원법 제15조의2 · 교육청 명칭 사용 지침",
+          penalty: "명칭 표기 위반: 벌점 10점(1차)",
+          fix: "\"○○교습소\" 형태의 등록 명칭을 사용하세요.",
+          swap: "예) \"○○학원\" → \"○○교습소\""
+        });
+      }
+    }
+    if (type === "gyoseupso") {
+      var hwMentions = findHakwonMentionsForGyoseupso(adText);
+      if (hwMentions.length > 0 && !(name && /학원/.test(name))) {
+        findings.push({
+          id: "name_gyoseupso_hakwon", group: "name", severity: "high",
+          title: "교습소 광고에 '학원' 명칭 사용 의심",
+          detail: "교습소 광고에서 \"학원\"이 붙은 명칭(\"" + hwMentions.join("\", \"") + "\")이 보입니다. 교습소는 \"학원\" 명칭을 사용할 수 없습니다.",
+          evidence: hwMentions,
+          basis: "학원법 제15조의2 · 교육청 명칭 사용 지침(강동송파교육지원청: 교습소의 '학원' 명칭 사용 금지)",
+          penalty: "명칭 표기 위반: 벌점 10점(1차)",
+          fix: "교습소 등록 명칭(\"○○교습소\")만 사용하세요.",
+          swap: "예) \"○○학원\" → \"○○교습소\""
+        });
+      }
+    }
+    if (/(초등학교|중학교|고등학교|유치원)\s*부설/.test(adText)) {
+      findings.push({
+        id: "name_affiliated", group: "name", severity: "mid",
+        title: "학교·유치원 부설로 오인될 수 있는 표현",
+        detail: "학교·유치원 명칭을 사용하거나 부설로 오인하게 하는 표현은 금지됩니다.",
+        basis: "학원법 제17조①9호 · 교육청 명칭 지침",
+        penalty: "표기 위반·과대광고 벌점 대상",
+        fix: "해당 표현이 사실과 다르면 삭제하세요.",
+        swap: "예) \"○○초등학교 부설\" 문구 삭제"
+      });
+    }
+
+    /* ===== 2. 등록·신고 번호 ===== */
+    var regStatus = "ok", regNote = "";
+    var regEntries = findRegEntries(adText);
+    var adRegNums = [], i;
+    for (i = 0; i < regEntries.length; i++) { if (adRegNums.indexOf(regEntries[i].num) === -1) adRegNums.push(regEntries[i].num); }
+    var hasJeHo = /제\s*\d{1,6}(?:\s*-\s*\d{1,6})?\s*호/.test(adText);
+    var hasRegWord = /(등록|신고)\s*(?:번호|제|\d)/.test(adText);
+
+    if (regEntries.length === 0) {
+      regStatus = "missing";
+      regNote = "광고에서 등록·신고 번호(\"제○○○호\")를 찾지 못했습니다." + (regNo ? " 입력하신 번호: " + regNo : "");
+      findings.push({
+        id: "req_regno", group: "required", severity: "high",
+        title: "필수 표시 누락: 등록·신고 번호",
+        evidence: [],
+        detail: "광고에 등록(신고)번호가 표시되어 있지 않습니다." + (regNo ? " 등록·신고 번호는 \"" + regNo + "\"입니다." : ""),
+        basis: "학원법 제15조③ · 시행령 제16조의3 제1호",
+        penalty: "등록(신고)증명서 내용 표시 위반: 벌점 10점(1차)·20점(2차)·30점(3차) [서울 일부 교육지원청 기준]",
+        fix: "광고 하단에 \"" + (regNo || ("○○교육지원청 " + word + " 제0000호")) + "\" 형식으로 표시하세요.",
+        swap: "예) " + (regNo || ("○○교육지원청 " + word + " 제0000호"))
+      });
+    } else {
+      var inDigits = inputRegDigits(regNo);
+      if (inDigits && adRegNums.length > 0 && adRegNums.indexOf(inDigits) === -1) {
+        regStatus = "mismatch";
+        regNote = "광고의 번호(" + adRegNums.join(", ") + ")가 입력하신 등록·신고 번호(" + inDigits + ")와 다릅니다.";
+        findings.push({
+          id: "req_regno", group: "required", severity: "high",
+          title: "등록·신고 번호 불일치 의심 (거짓 표시 위험)",
+          evidence: adRegNums,
+          detail: "입력하신 등록·신고 번호는 \"" + regNo + "\"인데, 광고에는 제" + adRegNums.join("호, 제") + "호로 표시되어 있습니다.",
+          basis: "학원법 제15조③ · 시행령 제16조의3 제1호",
+          penalty: "증명서 내용 거짓 표시: 벌점 20점·30점(2·3차) / 교습비등 거짓 표시라면 과태료 1차 100만 원",
+          fix: "등록(신고)증명서에 적힌 번호를 그대로 표시하세요.",
+          swap: "예) " + regNo
+        });
+      } else {
+        regStatus = "ok";
+        regNote = "등록·신고 번호가 표시되어 있습니다(제" + adRegNums.join("호, 제") + "호).";
+        if (!hasJeHo || !hasRegWord) {
+          findings.push({
+            id: "fmt_regno", group: "format", severity: "low",
+            title: "등록·신고 번호 표시 형식 보완 권장",
+            detail: "번호는 확인되었으나 \"관할 교육지원청 + 등록(신고) + 제○○호\" 형식으로 표시하는 것이 가장 명확합니다.",
+            basis: "교육지원청 광고 표시 예시(예: 00교육지원청 등록 제000호 길동보습학원)",
+            penalty: "형식이 불명확하면 부분표시로 볼 수 있음(벌점 5점)",
+            fix: "예: \"○○교육지원청 " + word + " 제0000호\" 형식으로 표기하세요.",
+            swap: "예) " + (regNo || ("○○교육지원청 " + word + " 제0000호"))
+          });
+        }
+      }
+    }
+    if (type === "gyoseupso" && /등록\s*제?\s*\d/.test(adText) && !/신고\s*제?\s*\d/.test(adText)) {
+      findings.push({
+        id: "fmt_regno_word", group: "format", severity: "low",
+        title: "교습소는 '신고' 번호로 표기",
+        detail: "교습소는 등록이 아니라 신고제이므로 \"○○교육지원청 신고 제0000호\"로 표기합니다.",
+        basis: "학원법 시행령 제16조의3 · 교육지원청 표시 예시",
+        penalty: "형식 오류는 부분표시로 볼 수 있음(벌점 5점)",
+        fix: "\"등록\"을 \"신고\"로 바꿔 표기하세요.",
+        swap: "예) ○○교육지원청 신고 제0000호"
+      });
+    }
+    if (type === "hagwon" && /신고\s*제?\s*\d/.test(adText) && !/등록\s*제?\s*\d/.test(adText)) {
+      findings.push({
+        id: "fmt_regno_word", group: "format", severity: "low",
+        title: "학원은 '등록' 번호로 표기",
+        detail: "학원은 등록제이므로 \"○○교육지원청 등록 제0000호\"로 표기합니다.",
+        basis: "학원법 시행령 제16조의3 · 교육지원청 표시 예시",
+        penalty: "형식 오류는 부분표시로 볼 수 있음(벌점 5점)",
+        fix: "\"신고\"를 \"등록\"으로 바꿔 표기하세요.",
+        swap: "예) ○○교육지원청 등록 제0000호"
+      });
+    }
+
+    /* ===== 3. 교습과정 ===== */
+    var coursesStatus = "ok", coursesNote = "";
+    var tokens = splitList(coursesRaw);
+    if (tokens.length > 0) {
+      var matchedCourses = [], missingCourses = [], k;
+      for (k = 0; k < tokens.length; k++) {
+        if (matchCourseInAd(tokens[k], adCompact)) matchedCourses.push(tokens[k]);
+        else missingCourses.push(tokens[k]);
+      }
+      if (matchedCourses.length === 0) {
+        coursesStatus = "missing";
+        coursesNote = "교습과정(" + tokens.join(", ") + ")이(가) 광고에 보이지 않습니다.";
+        findings.push({
+          id: "req_courses", group: "required", severity: "high",
+          title: "필수 표시 누락: 교습과정·교습과목",
+          evidence: [],
+          detail: "입력하신 교습과정·교습과목(" + tokens.join(", ") + ")이(가) 광고 본문에서 확인되지 않습니다.",
+          basis: "학원법 제15조③ · 시행령 제16조의3 제3호",
+          penalty: "등록(신고)증명서 내용 표시 위반: 벌점 10점(1차)·20점(2차)·30점(3차) [서울 일부 교육지원청 기준]",
+          fix: "광고에 실제 지도하는 교습과정·교습과목을 등록 내용과 같게 표시하세요.",
+          swap: "예) \"교습과정: " + tokens.join(", ") + "\""
+        });
+      } else if (missingCourses.length > 0) {
+        coursesStatus = "partial";
+        coursesNote = "일부 교습과정(" + missingCourses.join(", ") + ")이(가) 광고에 보이지 않습니다.";
+        findings.push({
+          id: "req_courses", group: "required", severity: "mid",
+          title: "교습과정 일부 누락 (부분 표시)",
+          evidence: missingCourses,
+          detail: "광고에 \"" + matchedCourses.join("\", \"") + "\"은(는) 표시되어 있으나, \"" + missingCourses.join("\", \"") + "\"이(가) 빠져 있습니다.",
+          basis: "학원법 제15조③ · 시행령 제16조의3 제3호",
+          penalty: "부분표시: 벌점 5점(1차)·10점(2차)·15점(3차) [서울 일부 교육지원청 기준]",
+          fix: "광고하는 모든 교습과정·교습과목을 등록 내용과 같게 표시하세요.",
+          swap: "예) \"교습과정: " + tokens.join(", ") + "\""
+        });
+      } else {
+        coursesStatus = "ok";
+        coursesNote = "입력하신 교습과정(" + tokens.join(", ") + ")이(가) 광고에 표시되어 있습니다.";
+      }
+    } else {
+      var subj = detectSubjects(adText);
+      if (subj.length > 0) {
+        coursesStatus = "ok";
+        coursesNote = "광고에서 과목 키워드(" + subj.join(", ") + ")가 감지되었습니다. 등록 교습과정과 같은지 확인하세요.";
+      } else {
+        coursesStatus = "partial";
+        coursesNote = "광고에서 교습과정·교습과목을 확인하지 못했습니다.";
+        findings.push({
+          id: "req_courses", group: "required", severity: "mid",
+          title: "교습과정·교습과목 표시 확인 필요",
+          evidence: [],
+          detail: "광고에서 교습과정·교습과목을 확인하지 못했습니다. 위 입력란에 등록 교습과정을 적으면 정확히 대조해 드립니다.",
+          basis: "학원법 제15조③ · 시행령 제16조의3 제3호",
+          penalty: "미표시 시 등록(신고)증명서 내용 표시 위반: 벌점 10점(1차) / 부분표시 5점",
+          fix: "광고에 교습과정·교습과목을 표시하세요.",
+          swap: "예) \"교습과정: 중등 수학, 고등 수학\""
+        });
+      }
+    }
+
+    /* ===== 4. 교습비 ===== */
+    var tuitionStatus = "ok", tuitionNote = "";
+    var adAmounts = uniqueNums(parseAmounts(adText));
+    var inAmounts = uniqueNums(parseAmounts(tuitionRaw));
+    var tuitionInquiry = /(?:교습비|수강료|학원비)[^.\n]{0,12}(?:문의|상담|별도|안내\s*드립|확인)/.test(adText);
+
+    if (adAmounts.length === 0) {
+      if (tuitionInquiry) {
+        tuitionStatus = "partial";
+        tuitionNote = "광고에 교습비 금액 없이 \"문의\" 등으로만 안내하고 있어 미표시로 판단될 수 있습니다.";
+        findings.push({
+          id: "req_tuition", group: "required", severity: "high",
+          title: "교습비등 미표시 위험: 금액 없이 '문의' 안내",
+          evidence: [],
+          detail: "광고에 교습비 금액이 없고 \"문의·상담\" 등으로만 안내하고 있습니다. 온라인 광고에는 교습비등을 금액으로 표시해야 합니다." + (tuitionRaw ? " 입력하신 교습비: " + tuitionRaw : ""),
+          basis: "학원법 제15조③",
+          penalty: "교습비등 미표시: 과태료 1차 50만 원·2차 100만 원·3차 200만 원 + 벌점 10점(1차)",
+          fix: "광고 하단에 과목별 교습비와 기간·횟수를 함께 표시하세요.",
+          swap: "예) \"교습비: " + (tuitionRaw || "중등 수학 주3회 각90분 월 250,000원") + "\""
+        });
+      } else {
+        tuitionStatus = "missing";
+        tuitionNote = "광고에서 교습비 금액을 찾지 못했습니다.";
+        findings.push({
+          id: "req_tuition", group: "required", severity: "high",
+          title: "필수 표시 누락: 교습비등",
+          evidence: [],
+          detail: "광고에 교습비등(금액)이 표시되어 있지 않습니다." + (tuitionRaw ? " 등록·입력하신 교습비: " + tuitionRaw : ""),
+          basis: "학원법 제15조③ · 제15조④",
+          penalty: "교습비등 미표시: 과태료 1차 50만 원·2차 100만 원·3차 200만 원 + 벌점 10점(1차)",
+          fix: "광고 하단에 과목별 교습비를 \"주○회 각○분 월○,○○○원\" 형식으로 표시하세요.",
+          swap: "예) \"교습비: " + (tuitionRaw || "중등 수학 주3회 각90분 월 250,000원") + "\""
+        });
+      }
+    } else {
+      var adAmtStr = [], j;
+      for (j = 0; j < adAmounts.length; j++) adAmtStr.push(fmtWon(adAmounts[j]));
+      if (inAmounts.length > 0) {
+        var common = intersectNums(inAmounts, adAmounts);
+        if (common.length === 0) {
+          tuitionStatus = "mismatch";
+          var inAmtStr = [];
+          for (j = 0; j < inAmounts.length; j++) inAmtStr.push(fmtWon(inAmounts[j]));
+          tuitionNote = "입력하신 교습비(" + inAmtStr.join(", ") + ")와 광고 금액(" + adAmtStr.join(", ") + ")이 다릅니다.";
+          findings.push({
+            id: "req_tuition", group: "required", severity: "high",
+            title: "교습비 금액 불일치 의심 (거짓 표시 위험)",
+            evidence: adAmtStr,
+            detail: "입력·등록 교습비는 " + inAmtStr.join(", ") + "인데 광고에는 " + adAmtStr.join(", ") + "으로 표시되어 있습니다. 등록 금액·게시 금액·광고 금액은 원 단위까지 같아야 합니다.",
+            basis: "학원법 제15조③ · 제15조④ · 제17조①9호",
+            penalty: "교습비등 거짓 표시: 과태료 1차 100만 원·2차 200만 원·3차 300만 원 + 벌점 10점(1차)",
+            fix: "교습비를 변경했다면 변경 등록(신고) 후 나이스·게시표·광고를 모두 같은 금액으로 맞추세요.",
+            swap: "예) \"교습비: " + (tuitionRaw || inAmtStr.join(", ")) + "\""
+          });
+        } else {
+          tuitionStatus = "ok";
+          tuitionNote = "금액(" + adAmtStr.join(", ") + ")이 표시되어 있으며 입력하신 교습비와 일치합니다.";
+        }
+      } else {
+        tuitionStatus = "ok";
+        tuitionNote = "금액(" + adAmtStr.join(", ") + ")이 표시되어 있습니다. 교육청 등록(신고) 금액과 원 단위까지 일치하는지 확인하세요.";
+      }
+      var periodCtx = /(?:월|주|개월|회|분|시간|차시)[^.\n]{0,8}\d[\d,]*(?:\.\d+)?\s*(?:만\s*)?원|\d[\d,]*(?:\.\d+)?\s*(?:만\s*)?원[^.\n]{0,8}(?:월|주|회|분|개월|시간|차시)/.test(adText);
+      if (!periodCtx) {
+        findings.push({
+          id: "fmt_tuition", group: "format", severity: "low",
+          title: "교습비 표기 형식 보완 권장",
+          detail: "금액은 있으나 교습 기간·횟수·시간이 함께 보이지 않습니다. \"주○회 각○분 월○,○○○원\" 형식으로 표시하면 가장 명확합니다.",
+          basis: "교육지원청 광고 표시 예시",
+          penalty: "형식이 불명확하면 부분표시로 볼 수 있음(벌점 5점)",
+          fix: "과목별로 기간·횟수·시간과 금액을 함께 적으세요.",
+          swap: "예) \"중등 수학 주3회 각90분 월 250,000원\""
+        });
+      }
+    }
+
+    /* ===== 5. 위험 표현 ===== */
+    var exprFindings = runExprRules(adText);
+    for (i = 0; i < exprFindings.length; i++) findings.push(exprFindings[i]);
+
+    /* ===== 6. 등급·점수·예상 처분 ===== */
+    var counts = { high: 0, mid: 0, low: 0 }, exprHigh = 0, exprCount = 0;
+    for (i = 0; i < findings.length; i++) {
+      counts[findings[i].severity] = (counts[findings[i].severity] || 0) + 1;
+      if (findings[i].group === "expression") {
+        exprCount++;
+        if (findings[i].severity === "high") exprHigh++;
+      }
+    }
+    var grade = counts.high > 0 ? "danger" : (counts.mid > 0 ? "caution" : "safe");
+    var gmeta = GRADE_META[grade];
+    var score = 100 - Math.min(100, counts.high * 15 + counts.mid * 7 + counts.low * 2);
+
+    var required = [
+      { key: "name", label: "학원·교습소 명칭", status: nameStatus, note: nameNote },
+      { key: "regNo", label: "등록·신고 번호", status: regStatus, note: regNote },
+      { key: "courses", label: "교습과정·교습과목", status: coursesStatus, note: coursesNote },
+      { key: "tuition", label: "교습비등", status: tuitionStatus, note: tuitionNote }
+    ];
+
+    var est = { fine: 0, points: 0, hasExpressionRisk: exprHigh > 0, notes: [] };
+    if (tuitionStatus === "missing" || tuitionStatus === "partial") {
+      est.fine += 500000; est.points += 10; est.notes.push("교습비등 미표시(1차)");
+    } else if (tuitionStatus === "mismatch") {
+      est.fine += 1000000; est.points += 10; est.notes.push("교습비등 거짓 표시(1차)");
+    }
+    var certMissing = false, certPartial = false;
+    for (i = 0; i < required.length; i++) {
+      if (required[i].key === "tuition") continue;
+      if (required[i].status === "missing" || required[i].status === "mismatch") certMissing = true;
+      else if (required[i].status === "partial") certPartial = true;
+    }
+    if (certMissing) { est.points += 10; est.notes.push("등록(신고)증명서 내용 표시 위반(1차)"); }
+    else if (certPartial) { est.points += 5; est.notes.push("등록(신고)증명서 내용 부분 표시(1차)"); }
+
+    var estimateText;
+    if (grade === "safe") {
+      estimateText = "표시 의무 위반에 해당하는 사유가 감지되지 않았습니다(참고용).";
+    } else {
+      var estParts = [];
+      if (est.fine > 0) estParts.push("과태료 " + fmtWon(est.fine));
+      if (est.points > 0) estParts.push("벌점 " + est.points + "점");
+      var base = estParts.length > 0 ? estParts.join(" + ") + "(1차 기준 추정)" : "";
+      var exprTxt = est.hasExpressionRisk ? "과대·거짓 광고 별도 벌점(1차 과대 20점~거짓 35점) 및 교습정지·등록말소 위험" : "";
+      if (base && exprTxt) estimateText = base + " + " + exprTxt;
+      else if (base) estimateText = base;
+      else if (exprTxt) estimateText = exprTxt;
+      else estimateText = "주의 항목이 있으나 과태료 산정 대상은 아닙니다(참고용).";
+    }
+
+    var reqProblems = 0;
+    for (i = 0; i < required.length; i++) { if (required[i].status !== "ok") reqProblems++; }
+    var summary;
+    if (grade === "safe") {
+      summary = "필수 표시 4항목이 모두 확인되었고 과대·거짓·선행학습 유발 위험 표현도 감지되지 않았습니다. (참고: 지적 없음이 적법을 보장하지는 않습니다.)";
+    } else {
+      var sp = [];
+      if (reqProblems > 0) sp.push("필수 표시 항목 " + reqProblems + "개에서 누락·일부 표시·불일치가 감지되었습니다");
+      if (exprCount > 0) sp.push("과대·거짓·선행학습 유발 등 위험 표현 " + exprCount + "건이 감지되었습니다");
+      if (sp.length === 0) sp.push("참고할 만한 주의 사항이 감지되었습니다");
+      summary = sp.join(", ") + ". " + (grade === "danger" ? "지금 바로 수정이 필요합니다." : "광고를 게시하기 전에 아래 항목을 점검하세요.");
+    }
+
+    var safeBlock = buildSafeBlock(input);
+    var nm = name || "[등록 명칭]";
+    var cs = coursesRaw || "[교습과정]";
+    var tu = tuitionRaw || "[교습비]";
+    var regLine = regNo || ("[관할 교육지원청] " + word + " 제[번호]호");
+    var safeAdExample = nm + "은(는) " + cs + " 정규반을 운영합니다.\n" +
+      "· 교습과정: " + cs + "\n" +
+      "· 교습비: " + tu + "\n" +
+      "· 수업 일정·교습비등 반환기준: 학원 게시표 참고\n" +
+      regLine + " " + nm;
+
+    return {
+      type: type, typeLabel: typeLabel,
+      grade: grade, gradeLabel: gmeta.label, gradeHeadline: gmeta.headline, gradeClass: gmeta.cls,
+      score: score, summary: summary,
+      counts: counts, exprHigh: exprHigh, exprCount: exprCount,
+      required: required, findings: findings,
+      estimate: est, estimateText: estimateText,
+      safeBlock: safeBlock, safeAdExample: safeAdExample,
+      statusLabel: STATUS_LABEL, sevLabel: SEV_LABEL,
+      disclaimer: DISCLAIMER
+    };
+  }
+
+  function buildReportText(res, input) {
+    input = input || {};
+    var L = [], i;
+    L.push("=== 학원·교습소 광고 자가진단 리포트 ===");
+    L.push("진단일: " + (input.date || "") + " / 기관 구분: " + res.typeLabel);
+    L.push("종합 등급: " + res.gradeLabel + " (점수 " + res.score + "/100)");
+    L.push("");
+    L.push("[요약]");
+    L.push(res.summary);
+    L.push("예상 처분(참고): " + res.estimateText);
+    L.push("");
+    L.push("[필수 표시 4항목]");
+    for (i = 0; i < res.required.length; i++) {
+      var r = res.required[i];
+      L.push((i + 1) + ". " + r.label + " — " + res.statusLabel[r.status] + " / " + r.note);
+    }
+    L.push("");
+    L.push("[발견 사항 " + res.findings.length + "건]");
+    if (res.findings.length === 0) L.push("- 감지된 위험 사유가 없습니다.");
+    for (i = 0; i < res.findings.length; i++) {
+      var f = res.findings[i];
+      L.push("[" + res.sevLabel[f.severity] + "] " + f.title);
+      if (f.detail) L.push("   · 내용: " + f.detail);
+      if (f.basis) L.push("   · 근거: " + f.basis);
+      if (f.penalty) L.push("   · 예상 처분: " + f.penalty);
+      if (f.fix) L.push("   · 수정 가이드: " + f.fix);
+      if (f.swap) L.push("   · 대체 문구: " + f.swap);
+    }
+    L.push("");
+    L.push("[바로 쓰는 안전 표시 블록]");
+    L.push(res.safeBlock.text);
+    L.push("");
+    L.push("[안전 광고 문구 예시]");
+    L.push(res.safeAdExample);
+    L.push("");
+    L.push("※ " + res.disclaimer);
+    return L.join("\n");
+  }
+
+  return {
+    DISCLAIMER: DISCLAIMER,
+    TYPE_LABEL: TYPE_LABEL,
+    EXPR_RULES: EXPR_RULES,
+    _internal: {
+      parseAmounts: parseAmounts, findRegEntries: findRegEntries, findAcademyNames: findAcademyNames,
+      splitList: splitList, buildSafeBlock: buildSafeBlock, runExprRules: runExprRules
+    },
+    diagnose: diagnose,
+    buildReportText: buildReportText
+  };
+})();
+/* ================= ENGINE:END ================= */
+
+/* ================= UI:START ================= */
+(function () {
+  "use strict";
+
+  var SAMPLES = {
+    violation: {
+      type: "hagwon",
+      name: "서울한빛수학학원",
+      regNo: "서울특별시강동송파교육지원청 등록 제1234호",
+      courses: "중등 수학, 고등 수학",
+      tuition: "중등수학 주3회 각90분 월 250,000원 / 고등수학 주2회 각120분 월 320,000원",
+      adText: "2027학년도 대입 대비! 국내 유일 1타 강사진이 직접 지도합니다.\n중1부터 수1·수2 선행 시작해야 늦지 않습니다!\n특목고 전원 합격! 합격률 100% 보장!\n성적 무조건 상승, 내신 1등급 보장반 운영.\n최고의 강사진과 함께 최상위권 도전!\n타 학원보다 빠른 성적 향상, 한빛수학학원에서 확인하세요.\n지금 등록하시면 수강료 100% 환급!"
+    },
+    good: {
+      type: "hagwon",
+      name: "한빛보습학원",
+      regNo: "서울특별시강동송파교육지원청 등록 제1234호",
+      courses: "중등 수학, 고등 수학",
+      tuition: "중등 수학 주3회 각90분 월 250,000원 / 고등 수학 주2회 각120분 월 320,000원",
+      adText: "한빛보습학원은 중등·고등 수학 정규반을 운영합니다.\n\n[광고 표시사항]\n· 등록번호: 서울특별시강동송파교육지원청 등록 제1234호\n· 학원 명칭: 한빛보습학원\n· 교습과정: 중등 수학, 고등 수학\n· 교습비: 중등 수학 주3회 각90분 월 250,000원 / 고등 수학 주2회 각120분 월 320,000원\n\n수업 일정과 교습비등 반환기준은 학원 내 게시표에서 확인하실 수 있습니다. 상담은 학원으로 문의해 주세요."
+    }
+  };
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  var lastResult = null, lastInput = null;
+
+  function getType() {
+    var els = document.getElementsByName("orgType"), i;
+    for (i = 0; i < els.length; i++) { if (els[i].checked) return els[i].value; }
+    return "hagwon";
+  }
+  function setType(v) {
+    var els = document.getElementsByName("orgType"), i;
+    for (i = 0; i < els.length; i++) { els[i].checked = (els[i].value === v); }
+  }
+  function readInput() {
+    return {
+      type: getType(),
+      name: $("inName").value,
+      regNo: $("inRegNo").value,
+      courses: $("inCourses").value,
+      tuition: $("inTuition").value,
+      adText: $("inAdText").value
+    };
+  }
+  function fillInput(s) {
+    setType(s.type);
+    $("inName").value = s.name;
+    $("inRegNo").value = s.regNo;
+    $("inCourses").value = s.courses;
+    $("inTuition").value = s.tuition;
+    $("inAdText").value = s.adText;
+  }
+
+  function todayStr() {
+    var d = new Date(), p = function (n) { return (n < 10 ? "0" : "") + n; };
+    return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
+  }
+
+  function reqStatusClass(st) {
+    if (st === "ok") return "ok";
+    if (st === "partial") return "partial";
+    return "missing";
+  }
+  function reqStatusIcon(st) {
+    if (st === "ok") return "✓";
+    if (st === "partial") return "!";
+    if (st === "mismatch") return "≠";
+    return "✕";
+  }
+
+  function renderResult(res, input) {
+    var c = res.gradeClass;
+    $("gradeBanner").className = "grade-banner " + c;
+    $("gradeLabel").textContent = res.gradeLabel;
+    $("gradeScore").textContent = res.score + "점";
+    $("gradeHeadline").textContent = res.gradeHeadline;
+    $("gradeSummary").textContent = res.summary;
+
+    var chips = [];
+    chips.push('<span class="chip' + (res.counts.high > 0 ? " chip-red" : "") + '">위험 ' + res.counts.high + "건</span>");
+    chips.push('<span class="chip' + (res.counts.mid > 0 ? " chip-amber" : "") + '">주의 ' + res.counts.mid + "건</span>");
+    chips.push('<span class="chip">참고 ' + res.counts.low + "건</span>");
+    chips.push('<span class="chip">예상 처분(참고): ' + esc(res.estimateText) + "</span>");
+    $("gradeChips").innerHTML = chips.join("");
+
+    var html = [], i;
+    for (i = 0; i < res.required.length; i++) {
+      var r = res.required[i];
+      var sc = reqStatusClass(r.status);
+      html.push('<div class="req-item ' + sc + '"><span class="st">' + reqStatusIcon(r.status) + "</span><div>" +
+        '<div class="t">' + esc(r.label) + "</div>" +
+        '<div class="s">' + esc(res.statusLabel[r.status]) + "</div>" +
+        '<div class="n">' + esc(r.note) + "</div></div></div>");
+    }
+    $("reqGrid").innerHTML = html.join("");
+
+    $("findingCount").textContent = "(" + res.findings.length + "건)";
+    if (res.findings.length === 0) {
+      $("findingList").innerHTML = '<div class="no-findings">감지된 위험 사유가 없습니다. 다만 이 결과는 입력하신 문구 기준의 참고용이며, 실제 등록 내용(나이스)과 모든 게시 채널을 다시 한번 대조해 주세요.</div>';
+    } else {
+      var fh = [];
+      for (i = 0; i < res.findings.length; i++) {
+        var f = res.findings[i];
+        var sevCls = f.severity === "high" ? "high" : (f.severity === "mid" ? "mid" : "low");
+        var q = "";
+        if (f.evidence && f.evidence.length > 0) {
+          var evHtml = [];
+          for (var e = 0; e < f.evidence.length; e++) evHtml.push("<mark>" + esc(f.evidence[e]) + "</mark>");
+          q = '<div class="quote">감지 문구: ' + evHtml.join(" ") + "</div>";
+        }
+        fh.push('<div class="finding sev-' + sevCls + '">' +
+          '<div class="finding-head"><span class="sev-tag ' + sevCls + '">' + esc(res.sevLabel[f.severity]) + "</span><h5>" + esc(f.title) + "</h5></div>" +
+          q +
+          (f.detail ? '<div class="detail">' + esc(f.detail) + "</div>" : "") +
+          '<dl class="kv">' +
+            (f.basis ? "<dt>근거</dt><dd>" + esc(f.basis) + "</dd>" : "") +
+            (f.penalty ? "<dt>예상 처분</dt><dd class=\"pen\">" + esc(f.penalty) + "</dd>" : "") +
+            (f.fix ? "<dt>수정 가이드</dt><dd class=\"fix\">" + esc(f.fix) + "</dd>" : "") +
+            (f.swap ? "<dt>대체 문구</dt><dd class=\"swap\">" + esc(f.swap) + "</dd>" : "") +
+          "</dl></div>");
+      }
+      $("findingList").innerHTML = fh.join("");
+    }
+
+    $("safeBlockText").textContent = res.safeBlock.text;
+    $("oneLineWrap").innerHTML = "<strong>한 줄 예시:</strong> " + esc(res.safeBlock.oneLine);
+    $("safeAdExample").textContent = res.safeAdExample;
+
+    $("results").hidden = false;
+    lastResult = res;
+    lastInput = input;
+  }
+
+  function showError(msg) {
+    var el = $("formError");
+    if (!msg) { el.hidden = true; el.textContent = ""; return; }
+    el.textContent = msg;
+    el.hidden = false;
+  }
+
+  function runDiagnosis() {
+    var input = readInput();
+    var ad = String(input.adText || "").trim();
+    if (ad.length < 10) {
+      showError("광고 문구를 10자 이상 붙여넣어 주세요. 상단의 샘플 버튼으로 먼저 체험해 볼 수도 있습니다.");
+      $("inAdText").focus();
+      return;
+    }
+    showError("");
+    var res = AcademyAdEngine.diagnose(input);
+    renderResult(res, input);
+    var top = $("results");
+    if (top.scrollIntoView) top.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function copyText(text, btn, doneLabel) {
+    var orig = btn.textContent;
+    function done(ok) {
+      btn.textContent = ok ? (doneLabel || "복사됨!") : "복사 실패 — 선택 후 복사해 주세요";
+      setTimeout(function () { btn.textContent = orig; }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallback(); });
+    } else { fallback(); }
+    function fallback() {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        done(!!ok);
+      } catch (e) { done(false); }
+    }
+  }
+
+  /* modal */
+  function openModal(title, bodyHtml, ico) {
+    $("modalTitle").textContent = title;
+    $("modalBody").innerHTML = bodyHtml;
+    $("modalIco").textContent = ico || "✓";
+    $("modalOverlay").hidden = false;
+  }
+  function closeModal() { $("modalOverlay").hidden = true; }
+
+  /* events */
+  $("btnRun").addEventListener("click", runDiagnosis);
+  $("btnSampleBad").addEventListener("click", function () { fillInput(SAMPLES.violation); runDiagnosis(); });
+  $("btnSampleGood").addEventListener("click", function () { fillInput(SAMPLES.good); runDiagnosis(); });
+  $("btnClear").addEventListener("click", function () {
+    $("inName").value = ""; $("inRegNo").value = ""; $("inCourses").value = ""; $("inTuition").value = ""; $("inAdText").value = "";
+    $("results").hidden = true; showError(""); lastResult = null; $("inAdText").focus();
+  });
+  $("btnReset").addEventListener("click", function () {
+    $("results").hidden = true; showError("");
+    var t = $("tool"); if (t.scrollIntoView) t.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  $("btnCopyBlock").addEventListener("click", function () {
+    if (lastResult) copyText(lastResult.safeBlock.text, this);
+  });
+  $("btnCopyOneLine").addEventListener("click", function () {
+    if (lastResult) copyText(lastResult.safeBlock.oneLine, this);
+  });
+  $("btnCopyReport").addEventListener("click", function () {
+    if (lastResult) {
+      var inp = lastInput || {};
+      inp.date = todayStr();
+      copyText(AcademyAdEngine.buildReportText(lastResult, inp), this);
+    }
+  });
+  $("btnPrint").addEventListener("click", function () {
+    document.body.classList.add("printing-result");
+    window.print();
+    setTimeout(function () { document.body.classList.remove("printing-result"); }, 800);
+  });
+  if (window.addEventListener) {
+    window.addEventListener("afterprint", function () { document.body.classList.remove("printing-result"); });
+  }
+  $("btnGoKit").addEventListener("click", function () {
+    var el = $("pricing"); if (el && el.scrollIntoView) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    $("wlPlan").value = "kit";
+  });
+
+  var kitCtas = document.querySelectorAll(".js-kit-cta"), ki;
+  for (ki = 0; ki < kitCtas.length; ki++) {
+    kitCtas[ki].addEventListener("click", function () {
+      var plan = this.getAttribute("data-plan");
+      $("wlPlan").value = (plan === "kit") ? "kit" : "saas-lite";
+      var el = $("waitlist"); if (el && el.scrollIntoView) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      setTimeout(function () { $("wlPlan").focus(); }, 400);
+    });
+  }
+
+  $("waitlistForm").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var plan = $("wlPlan").value;
+    var err = $("wlError");
+    if (!plan) { err.textContent = "관심 상품을 선택해 주세요."; err.hidden = false; return; }
+    if (!$("wlConsent").checked) { err.textContent = "개인정보 수집·이용 동의(필수)에 체크해 주세요."; err.hidden = false; return; }
+    err.hidden = true;
+    var planText = $("wlPlan").options[$("wlPlan").selectedIndex].text;
+    var academy = $("wlAcademy").value || "(미입력)";
+    var contact = $("wlContact").value || "(미입력)";
+    var note = $("wlNote").value || "(없음)";
+    var html = '<p><strong>신청 데모가 정상적으로 확인되었습니다.</strong></p>' +
+      '<p>이 페이지는 0원 시제품 데모라 <strong>입력 내용이 어디에도 전송·저장되지 않았습니다.</strong></p>' +
+      '<div class="summary-box">' +
+      "· 관심 상품: " + esc(planText) + "<br>" +
+      "· 학원·교습소 명칭: " + esc(academy) + "<br>" +
+      "· 연락처: " + esc(contact) + "<br>" +
+      "· 메모: " + esc(note) +
+      "</div>" +
+      "<p>실제 서비스 오픈 시 이 폼이 개인정보 수집·이용 동의 절차와 함께 실제 접수로 연결됩니다.</p>";
+    openModal("사전 알림 신청 (데모 확인)", html, "✓");
+  });
+
+  $("modalClose").addEventListener("click", closeModal);
+  $("modalOverlay").addEventListener("click", function (e) { if (e.target === this) closeModal(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeModal(); });
+
+  /* URL 해시로 샘플 자동 실행 (?demo=bad|good) — 테스트·시연용 */
+  try {
+    var m = String(window.location.search || "").match(/[?&]demo=(bad|good)/);
+    if (m === null) { m = String(window.location.hash || "").match(/demo=(bad|good)/); }
+    if (m) {
+      fillInput(m[1] === "bad" ? SAMPLES.violation : SAMPLES.good);
+      runDiagnosis();
+    }
+  } catch (e) {}
+})();
+/* ================= UI:END ================= */
+</script>
+</body>
+</html>
